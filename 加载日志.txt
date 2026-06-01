@@ -1,0 +1,2075 @@
+[2026-02-16 18:16:08] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-02-16 18:16:08] [MPQ][DIAG] frozen=True
+[2026-02-16 18:16:08] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_GuangYun.blp
+[2026-02-16 18:16:08] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_m88651out.blp
+[2026-02-16 18:16:08] [MPQ][DIAG] executable=d:\Users\Administrator\Desktop\人生脚步模型编辑器v2.1\人生脚步模型编辑器.exe
+[2026-02-16 18:16:08] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian00.blp
+[2026-02-16 18:16:08] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian01.blp
+[2026-02-16 18:16:08] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_m88652out.blp
+[2026-02-16 18:16:08] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShenTiGuang.blp
+[2026-02-16 18:16:08] [MPQ][DIAG] cwd=d:\Users\Administrator\Desktop\人生脚步模型编辑器v2.1
+[2026-02-16 18:16:08] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian02.blp
+[2026-02-16 18:16:08] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian03.blp
+[2026-02-16 18:16:08] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian04.blp
+[2026-02-16 18:16:08] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian05.blp
+[2026-02-16 18:16:08] [MPQ][DIAG] _MEIPASS=d:\Users\Administrator\Desktop\人生脚步模型编辑器v2.1\_internal
+[2026-02-16 18:16:08] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian06.blp
+[2026-02-16 18:16:08] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian07.blp
+[2026-02-16 18:16:08] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian08.blp
+[2026-02-16 18:16:08] [MPQ][DIAG] 当前使用的魔兽目录: F:\Games\Warcraft III Frozen Throne\
+[2026-02-16 18:16:08] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian09.blp
+[2026-02-16 18:16:08] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian10.blp
+[2026-02-16 18:16:08] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\Effect_LiuGuang_Purple.blp
+[2026-02-16 18:16:08] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\Effect_LiuGuang_Red.blp
+[2026-02-16 18:16:08] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_m88600out.blp
+[2026-02-16 18:16:08] [MPQ][DIAG] StormLib ok=True dll=d:\Users\Administrator\Desktop\人生脚步模型编辑器v2.1\StormLib.dll
+[2026-02-16 18:16:08] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-02-16 18:16:08] [MPQ][DIAG] War3Patch.mpq -> F:\Games\Warcraft III Frozen Throne\War3Patch.mpq (exists=True)
+[2026-02-16 18:16:08] ✅ 从MPQ加载资源: War3x.mpq -> Textures\Red_Glow3.blp
+[2026-02-16 18:16:08] [MPQ][DIAG]   shared_open=True
+[2026-02-16 18:16:08] ✅ 从MPQ加载资源: War3x.mpq -> Textures\star5tga.blp
+[2026-02-16 18:16:08] [MPQ][DIAG] War3xLocal.mpq -> F:\Games\Warcraft III Frozen Throne\War3xLocal.mpq (exists=True)
+[2026-02-16 18:16:08] [MPQ][DIAG]   shared_open=True
+[2026-02-16 18:16:08] [MPQ][DIAG] War3x.mpq -> F:\Games\Warcraft III Frozen Throne\War3x.mpq (exists=True)
+[2026-02-16 18:16:08] [MPQ][DIAG]   shared_open=True
+[2026-02-16 18:16:08] [MPQ][DIAG] War3.mpq -> F:\Games\Warcraft III Frozen Throne\War3.mpq (exists=True)
+[2026-02-16 18:16:08] [MPQ][DIAG]   shared_open=True
+[2026-02-16 18:16:08] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-02-16 18:16:08] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_m88601out.blp
+[2026-02-16 18:17:45] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-02-16 18:17:45] [MPQ][DIAG] frozen=True
+[2026-02-16 18:17:45] [MPQ][DIAG] executable=d:\Users\Administrator\Desktop\人生脚步模型编辑器v2.1\人生脚步模型编辑器.exe
+[2026-02-16 18:17:45] [MPQ][DIAG] cwd=d:\Users\Administrator\Desktop\人生脚步模型编辑器v2.1
+[2026-02-16 18:17:45] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_m88651out.blp
+[2026-02-16 18:17:45] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_m88652out.blp
+[2026-02-16 18:17:45] [MPQ][DIAG] _MEIPASS=d:\Users\Administrator\Desktop\人生脚步模型编辑器v2.1\_internal
+[2026-02-16 18:17:45] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian00.blp
+[2026-02-16 18:17:45] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_GuangYun.blp
+[2026-02-16 18:17:45] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian03.blp
+[2026-02-16 18:17:45] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShenTiGuang.blp
+[2026-02-16 18:17:45] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian02.blp
+[2026-02-16 18:17:45] [MPQ][DIAG] 当前使用的魔兽目录: F:\Games\Warcraft III Frozen Throne\
+[2026-02-16 18:17:45] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian01.blp
+[2026-02-16 18:17:45] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian04.blp
+[2026-02-16 18:17:45] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian06.blp
+[2026-02-16 18:17:45] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian05.blp
+[2026-02-16 18:17:45] [MPQ][DIAG] StormLib ok=True dll=d:\Users\Administrator\Desktop\人生脚步模型编辑器v2.1\StormLib.dll
+[2026-02-16 18:17:45] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian07.blp
+[2026-02-16 18:17:45] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian08.blp
+[2026-02-16 18:17:45] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian09.blp
+[2026-02-16 18:17:45] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-02-16 18:17:45] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian10.blp
+[2026-02-16 18:17:45] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\Effect_LiuGuang_Purple.blp
+[2026-02-16 18:17:45] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_m88600out.blp
+[2026-02-16 18:17:45] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\Effect_LiuGuang_Red.blp
+[2026-02-16 18:17:45] [MPQ][DIAG] War3Patch.mpq -> F:\Games\Warcraft III Frozen Throne\War3Patch.mpq (exists=True)
+[2026-02-16 18:17:45] [MPQ][DIAG]   shared_open=True
+[2026-02-16 18:17:45] [MPQ][DIAG] War3xLocal.mpq -> F:\Games\Warcraft III Frozen Throne\War3xLocal.mpq (exists=True)
+[2026-02-16 18:17:45] [MPQ][DIAG]   shared_open=True
+[2026-02-16 18:17:45] ✅ 从MPQ加载资源: War3x.mpq -> Textures\Red_Glow3.blp
+[2026-02-16 18:17:45] ✅ 从MPQ加载资源: War3x.mpq -> Textures\star5tga.blp
+[2026-02-16 18:17:45] [MPQ][DIAG] War3x.mpq -> F:\Games\Warcraft III Frozen Throne\War3x.mpq (exists=True)
+[2026-02-16 18:17:45] [MPQ][DIAG]   shared_open=True
+[2026-02-16 18:17:45] [MPQ][DIAG] War3.mpq -> F:\Games\Warcraft III Frozen Throne\War3.mpq (exists=True)
+[2026-02-16 18:17:45] [MPQ][DIAG]   shared_open=True
+[2026-02-16 18:17:45] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-02-16 18:17:45] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_m88601out.blp
+[2026-02-23 10:47:48] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-02-23 10:47:48] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_m88652out.blp
+[2026-02-23 10:47:48] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_GuangYun.blp
+[2026-02-23 10:47:48] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_m88651out.blp
+[2026-02-23 10:47:48] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShenTiGuang.blp
+[2026-02-23 10:47:48] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian01.blp
+[2026-02-23 10:47:48] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian00.blp
+[2026-02-23 10:47:48] [MPQ][DIAG] frozen=True
+[2026-02-23 10:47:48] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian03.blp
+[2026-02-23 10:47:48] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian02.blp
+[2026-02-23 10:47:48] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian04.blp
+[2026-02-23 10:47:48] [MPQ][DIAG] executable=d:\Users\Administrator\Desktop\人生脚步模型编辑器v2.1\人生脚步模型编辑器.exe
+[2026-02-23 10:47:48] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian05.blp
+[2026-02-23 10:47:48] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian06.blp
+[2026-02-23 10:47:48] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian07.blp
+[2026-02-23 10:47:48] [MPQ][DIAG] cwd=d:\Users\Administrator\Desktop\人生脚步模型编辑器v2.1
+[2026-02-23 10:47:48] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian09.blp
+[2026-02-23 10:47:48] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian08.blp
+[2026-02-23 10:47:48] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian10.blp
+[2026-02-23 10:47:48] [MPQ][DIAG] _MEIPASS=d:\Users\Administrator\Desktop\人生脚步模型编辑器v2.1\_internal
+[2026-02-23 10:47:48] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\Effect_LiuGuang_Purple.blp
+[2026-02-23 10:47:48] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\Effect_LiuGuang_Red.blp
+[2026-02-23 10:47:48] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_m88600out.blp
+[2026-02-23 10:47:48] [MPQ][DIAG] 当前使用的魔兽目录: F:\Games\Warcraft III Frozen Throne\
+[2026-02-23 10:47:48] [MPQ][DIAG] StormLib ok=True dll=d:\Users\Administrator\Desktop\人生脚步模型编辑器v2.1\StormLib.dll
+[2026-02-23 10:47:48] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-02-23 10:47:48] [MPQ][DIAG] War3Patch.mpq -> F:\Games\Warcraft III Frozen Throne\War3Patch.mpq (exists=True)
+[2026-02-23 10:47:48] [MPQ][DIAG]   shared_open=True
+[2026-02-23 10:47:48] [MPQ][DIAG] War3xLocal.mpq -> F:\Games\Warcraft III Frozen Throne\War3xLocal.mpq (exists=True)
+[2026-02-23 10:47:48] [MPQ][DIAG]   shared_open=True
+[2026-02-23 10:47:48] [MPQ][DIAG] War3x.mpq -> F:\Games\Warcraft III Frozen Throne\War3x.mpq (exists=True)
+[2026-02-23 10:47:48] [MPQ][DIAG]   shared_open=True
+[2026-02-23 10:47:48] ✅ 从MPQ加载资源: War3x.mpq -> Textures\star5tga.blp
+[2026-02-23 10:47:48] ✅ 从MPQ加载资源: War3x.mpq -> Textures\Red_Glow3.blp
+[2026-02-23 10:47:48] [MPQ][DIAG] War3.mpq -> F:\Games\Warcraft III Frozen Throne\War3.mpq (exists=True)
+[2026-02-23 10:47:48] [MPQ][DIAG]   shared_open=True
+[2026-02-23 10:47:48] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-02-23 10:47:48] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_m88601out.blp
+[2026-02-23 10:50:15] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-02-23 10:50:15] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_m88652out.blp
+[2026-02-23 10:50:15] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_m88651out.blp
+[2026-02-23 10:50:15] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_GuangYun.blp
+[2026-02-23 10:50:15] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShenTiGuang.blp
+[2026-02-23 10:50:15] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian00.blp
+[2026-02-23 10:50:15] [MPQ][DIAG] frozen=True
+[2026-02-23 10:50:15] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian01.blp
+[2026-02-23 10:50:15] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian03.blp
+[2026-02-23 10:50:15] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian02.blp
+[2026-02-23 10:50:15] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian04.blp
+[2026-02-23 10:50:15] [MPQ][DIAG] executable=d:\Users\Administrator\Desktop\人生脚步模型编辑器v2.1\人生脚步模型编辑器.exe
+[2026-02-23 10:50:15] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian05.blp
+[2026-02-23 10:50:15] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian06.blp
+[2026-02-23 10:50:15] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian07.blp
+[2026-02-23 10:50:15] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian08.blp
+[2026-02-23 10:50:15] [MPQ][DIAG] cwd=d:\Users\Administrator\Desktop\人生脚步模型编辑器v2.1
+[2026-02-23 10:50:15] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_m88600out.blp
+[2026-02-23 10:50:15] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian10.blp
+[2026-02-23 10:50:15] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\Effect_LiuGuang_Purple.blp
+[2026-02-23 10:50:15] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian09.blp
+[2026-02-23 10:50:15] [MPQ][DIAG] _MEIPASS=d:\Users\Administrator\Desktop\人生脚步模型编辑器v2.1\_internal
+[2026-02-23 10:50:15] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\Effect_LiuGuang_Red.blp
+[2026-02-23 10:50:15] [MPQ][DIAG] 当前使用的魔兽目录: F:\Games\Warcraft III Frozen Throne\
+[2026-02-23 10:50:15] [MPQ][DIAG] StormLib ok=True dll=d:\Users\Administrator\Desktop\人生脚步模型编辑器v2.1\StormLib.dll
+[2026-02-23 10:50:15] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-02-23 10:50:15] [MPQ][DIAG] War3Patch.mpq -> F:\Games\Warcraft III Frozen Throne\War3Patch.mpq (exists=True)
+[2026-02-23 10:50:16] ✅ 从MPQ加载资源: War3x.mpq -> Textures\Red_Glow3.blp
+[2026-02-23 10:50:16] [MPQ][DIAG]   shared_open=True
+[2026-02-23 10:50:16] ✅ 从MPQ加载资源: War3x.mpq -> Textures\star5tga.blp
+[2026-02-23 10:50:16] [MPQ][DIAG] War3xLocal.mpq -> F:\Games\Warcraft III Frozen Throne\War3xLocal.mpq (exists=True)
+[2026-02-23 10:50:16] [MPQ][DIAG]   shared_open=True
+[2026-02-23 10:50:16] [MPQ][DIAG] War3x.mpq -> F:\Games\Warcraft III Frozen Throne\War3x.mpq (exists=True)
+[2026-02-23 10:50:16] [MPQ][DIAG]   shared_open=True
+[2026-02-23 10:50:16] [MPQ][DIAG] War3.mpq -> F:\Games\Warcraft III Frozen Throne\War3.mpq (exists=True)
+[2026-02-23 10:50:16] [MPQ][DIAG]   shared_open=True
+[2026-02-23 10:50:16] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-02-23 10:50:16] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_m88601out.blp
+[2026-02-23 10:55:37] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-02-23 10:55:37] [MPQ][DIAG] frozen=True
+[2026-02-23 10:55:37] [MPQ][DIAG] executable=d:\Users\Administrator\Desktop\人生脚步模型编辑器v2.1\人生脚步模型编辑器.exe
+[2026-02-23 10:55:37] [MPQ][DIAG] cwd=d:\Users\Administrator\Desktop\人生脚步模型编辑器v2.1
+[2026-02-23 10:55:37] [MPQ][DIAG] _MEIPASS=d:\Users\Administrator\Desktop\人生脚步模型编辑器v2.1\_internal
+[2026-02-23 10:55:37] [MPQ][DIAG] 当前使用的魔兽目录: F:\Games\Warcraft III Frozen Throne\
+[2026-02-23 10:55:37] [MPQ][DIAG] StormLib ok=True dll=d:\Users\Administrator\Desktop\人生脚步模型编辑器v2.1\StormLib.dll
+[2026-02-23 10:55:37] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-02-23 10:55:37] [MPQ][DIAG] War3Patch.mpq -> F:\Games\Warcraft III Frozen Throne\War3Patch.mpq (exists=True)
+[2026-02-23 10:55:37] [MPQ][DIAG]   shared_open=True
+[2026-02-23 10:55:37] [MPQ][DIAG] War3xLocal.mpq -> F:\Games\Warcraft III Frozen Throne\War3xLocal.mpq (exists=True)
+[2026-02-23 10:55:37] [MPQ][DIAG]   shared_open=True
+[2026-02-23 10:55:37] [MPQ][DIAG] War3x.mpq -> F:\Games\Warcraft III Frozen Throne\War3x.mpq (exists=True)
+[2026-02-23 10:55:37] [MPQ][DIAG]   shared_open=True
+[2026-02-23 10:55:37] [MPQ][DIAG] War3.mpq -> F:\Games\Warcraft III Frozen Throne\War3.mpq (exists=True)
+[2026-02-23 10:55:37] [MPQ][DIAG]   shared_open=True
+[2026-02-23 10:55:37] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-02-23 10:55:37] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\学员问题模型\三千世界\新建文件夹 (2)\20260223101957.blp
+[2026-02-23 13:36:54] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-02-23 13:36:54] ✅ 从模型目录加载资源: F:\淘宝资源\接单模型\清姬带冠\2026.2.23\150_skin1.blp
+[2026-02-23 13:36:54] [MPQ][DIAG] frozen=True
+[2026-02-23 13:36:54] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-02-23 13:36:54] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-02-23 13:36:54] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-02-23 13:36:54] [MPQ][DIAG] 当前使用的魔兽目录: F:\Games\Warcraft III Frozen Throne\
+[2026-02-23 13:36:54] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-02-23 13:36:54] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-02-23 13:36:54] [MPQ][DIAG] War3Patch.mpq -> F:\Games\Warcraft III Frozen Throne\War3Patch.mpq (exists=True)
+[2026-02-23 13:36:54] [MPQ][DIAG]   shared_open=True
+[2026-02-23 13:36:54] [MPQ][DIAG] War3xLocal.mpq -> F:\Games\Warcraft III Frozen Throne\War3xLocal.mpq (exists=True)
+[2026-02-23 13:36:54] [MPQ][DIAG]   shared_open=True
+[2026-02-23 13:36:54] [MPQ][DIAG] War3x.mpq -> F:\Games\Warcraft III Frozen Throne\War3x.mpq (exists=True)
+[2026-02-23 13:36:54] [MPQ][DIAG]   shared_open=True
+[2026-02-23 13:36:54] [MPQ][DIAG] War3.mpq -> F:\Games\Warcraft III Frozen Throne\War3.mpq (exists=True)
+[2026-02-23 13:36:55] [MPQ][DIAG]   shared_open=True
+[2026-02-23 13:36:55] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-02-23 13:36:55] ✅ 从模型目录加载资源: F:\淘宝资源\接单模型\清姬带冠\2026.2.23\150_skin1_a.blp
+[2026-02-23 15:59:31] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-02-23 15:59:31] [MPQ][DIAG] frozen=True
+[2026-02-23 15:59:31] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-02-23 15:59:31] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-02-23 15:59:31] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-02-23 15:59:31] [MPQ][DIAG] 当前使用的魔兽目录: F:\Games\Warcraft III Frozen Throne\
+[2026-02-23 15:59:31] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-02-23 15:59:31] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-02-23 15:59:31] [MPQ][DIAG] War3Patch.mpq -> F:\Games\Warcraft III Frozen Throne\War3Patch.mpq (exists=True)
+[2026-02-23 15:59:31] [MPQ][DIAG]   shared_open=True
+[2026-02-23 15:59:31] [MPQ][DIAG] War3xLocal.mpq -> F:\Games\Warcraft III Frozen Throne\War3xLocal.mpq (exists=True)
+[2026-02-23 15:59:31] [MPQ][DIAG]   shared_open=True
+[2026-02-23 15:59:31] [MPQ][DIAG] War3x.mpq -> F:\Games\Warcraft III Frozen Throne\War3x.mpq (exists=True)
+[2026-02-23 15:59:31] ✅ 从软件根目录/mpq/war3/加载资源: D:\mpq\war3\Textures\white.blp
+[2026-02-23 15:59:31] [MPQ][DIAG]   shared_open=True
+[2026-02-23 15:59:31] [MPQ][DIAG] War3.mpq -> F:\Games\Warcraft III Frozen Throne\War3.mpq (exists=True)
+[2026-02-23 15:59:31] [MPQ][DIAG]   shared_open=True
+[2026-02-23 15:59:31] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-02-23 15:59:31] ✅ 从模型目录加载资源: d:\HHXM\LSWJ\Footman.blp
+[2026-02-23 16:01:36] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-02-23 16:01:36] [MPQ][DIAG] frozen=True
+[2026-02-23 16:01:36] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-02-23 16:01:36] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-02-23 16:01:36] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-02-23 16:01:36] ✅ 从软件根目录/mpq/war3/加载资源: D:\mpq\war3\Textures\white.blp
+[2026-02-23 16:01:36] [MPQ][DIAG] 当前使用的魔兽目录: F:\Games\Warcraft III Frozen Throne\
+[2026-02-23 16:01:36] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-02-23 16:01:36] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-02-23 16:01:36] [MPQ][DIAG] War3Patch.mpq -> F:\Games\Warcraft III Frozen Throne\War3Patch.mpq (exists=True)
+[2026-02-23 16:01:36] [MPQ][DIAG]   shared_open=True
+[2026-02-23 16:01:36] [MPQ][DIAG] War3xLocal.mpq -> F:\Games\Warcraft III Frozen Throne\War3xLocal.mpq (exists=True)
+[2026-02-23 16:01:36] [MPQ][DIAG]   shared_open=True
+[2026-02-23 16:01:36] [MPQ][DIAG] War3x.mpq -> F:\Games\Warcraft III Frozen Throne\War3x.mpq (exists=True)
+[2026-02-23 16:01:36] [MPQ][DIAG]   shared_open=True
+[2026-02-23 16:01:36] [MPQ][DIAG] War3.mpq -> F:\Games\Warcraft III Frozen Throne\War3.mpq (exists=True)
+[2026-02-23 16:01:36] [MPQ][DIAG]   shared_open=True
+[2026-02-23 16:01:36] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-02-23 16:01:36] ✅ 从模型目录加载资源: d:\HHXM\LSWJ\Footman.blp
+[2026-02-23 16:21:44] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-02-23 16:21:44] [MPQ][DIAG] frozen=True
+[2026-02-23 16:21:44] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-02-23 16:21:44] [MPQ][DIAG] cwd=D:\HHXM\人生脚步模型编辑器
+[2026-02-23 16:21:44] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-02-23 16:21:44] [MPQ][DIAG] 当前使用的魔兽目录: F:\Games\Warcraft III Frozen Throne\
+[2026-02-23 16:21:44] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-02-23 16:21:44] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_m88652out.blp
+[2026-02-23 16:21:44] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_GuangYun.blp
+[2026-02-23 16:21:44] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-02-23 16:21:44] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_m88651out.blp
+[2026-02-23 16:21:44] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShenTiGuang.blp
+[2026-02-23 16:21:44] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian01.blp
+[2026-02-23 16:21:44] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian00.blp
+[2026-02-23 16:21:44] [MPQ][DIAG] War3Patch.mpq -> F:\Games\Warcraft III Frozen Throne\War3Patch.mpq (exists=True)
+[2026-02-23 16:21:44] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian03.blp
+[2026-02-23 16:21:44] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian02.blp
+[2026-02-23 16:21:44] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian05.blp
+[2026-02-23 16:21:44] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian04.blp
+[2026-02-23 16:21:44] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian06.blp
+[2026-02-23 16:21:44] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian09.blp
+[2026-02-23 16:21:44] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian07.blp
+[2026-02-23 16:21:44] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian10.blp
+[2026-02-23 16:21:44] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_ShanDian08.blp
+[2026-02-23 16:21:44] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_m88600out.blp
+[2026-02-23 16:21:44] [MPQ][DIAG]   shared_open=True
+[2026-02-23 16:21:44] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\Effect_LiuGuang_Purple.blp
+[2026-02-23 16:21:44] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\Effect_LiuGuang_Red.blp
+[2026-02-23 16:21:44] [MPQ][DIAG] War3xLocal.mpq -> F:\Games\Warcraft III Frozen Throne\War3xLocal.mpq (exists=True)
+[2026-02-23 16:21:44] [MPQ][DIAG]   shared_open=True
+[2026-02-23 16:21:44] [MPQ][DIAG] War3x.mpq -> F:\Games\Warcraft III Frozen Throne\War3x.mpq (exists=True)
+[2026-02-23 16:21:44] ✅ 从软件根目录/mpq/war3/加载资源: D:\mpq\war3\Textures\star5tga.blp
+[2026-02-23 16:21:44] [MPQ][DIAG]   shared_open=True
+[2026-02-23 16:21:44] [MPQ][DIAG] War3.mpq -> F:\Games\Warcraft III Frozen Throne\War3.mpq (exists=True)
+[2026-02-23 16:21:44] ✅ 从软件根目录/mpq/war3/加载资源: D:\mpq\war3\Textures\Red_Glow3.blp
+[2026-02-23 16:21:44] [MPQ][DIAG]   shared_open=True
+[2026-02-23 16:21:44] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-02-23 16:21:44] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\头部尾部测试\war3mapImported\HHXM_m88601out.blp
+[2026-03-19 09:48:17] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-19 09:48:17] [MPQ][DIAG] frozen=True
+[2026-03-19 09:48:17] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-19 09:48:17] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-19 09:48:17] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-19 09:48:17] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-19 09:48:17] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-19 09:48:17] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-19 09:48:17] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-19 09:48:17] [MPQ][DIAG]   shared_open=True
+[2026-03-19 09:48:17] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-19 09:48:17] [MPQ][DIAG]   shared_open=True
+[2026-03-19 09:48:17] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-19 09:48:17] [MPQ][DIAG]   shared_open=True
+[2026-03-19 09:48:17] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-19 09:48:17] [MPQ][DIAG]   shared_open=True
+[2026-03-19 09:48:17] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-19 09:48:17] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\学员问题模型\25\奥X\Omegamon X.blp
+[2026-03-19 10:24:51] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-19 10:24:51] [MPQ][DIAG] frozen=True
+[2026-03-19 10:24:51] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-19 10:24:51] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-19 10:24:51] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-19 10:24:51] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-19 10:24:51] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-19 10:24:51] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-19 10:24:51] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-19 10:24:51] [MPQ][DIAG]   shared_open=True
+[2026-03-19 10:24:51] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-19 10:24:51] [MPQ][DIAG]   shared_open=True
+[2026-03-19 10:24:51] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-19 10:24:51] ✅ 从MPQ加载资源: War3x.mpq -> Textures\Dust3x.blp
+[2026-03-19 10:24:51] [MPQ][DIAG]   shared_open=True
+[2026-03-19 10:24:51] ✅ 从MPQ加载资源: War3x.mpq -> Textures\gutz.blp
+[2026-03-19 10:24:51] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-19 10:24:51] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-03-19 10:24:51] [MPQ][DIAG]   shared_open=True
+[2026-03-19 10:24:51] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-19 10:24:51] ✅ 从MPQ加载资源: War3.mpq -> Textures\Knight.blp
+[2026-03-23 08:32:38] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-23 08:32:38] [MPQ][DIAG] frozen=True
+[2026-03-23 08:32:38] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-23 08:32:38] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-23 08:32:38] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-23 08:32:38] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-23 08:32:38] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX03.blp
+[2026-03-23 08:32:38] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX01.blp
+[2026-03-23 08:32:38] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX04.blp
+[2026-03-23 08:32:38] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX06.blp
+[2026-03-23 08:32:38] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX07.blp
+[2026-03-23 08:32:38] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX05.blp
+[2026-03-23 08:32:38] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX02.blp
+[2026-03-23 08:32:38] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-23 08:32:38] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX09.blp
+[2026-03-23 08:32:38] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX08.blp
+[2026-03-23 08:32:38] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-23 08:32:38] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-23 08:32:38] [MPQ][DIAG]   shared_open=True
+[2026-03-23 08:32:38] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-23 08:32:38] [MPQ][DIAG]   shared_open=True
+[2026-03-23 08:32:38] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-23 08:32:39] [MPQ][DIAG]   shared_open=True
+[2026-03-23 08:32:39] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-23 08:32:39] [MPQ][DIAG]   shared_open=True
+[2026-03-23 08:32:39] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-23 08:32:39] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX00.blp
+[2026-03-23 08:33:26] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-23 08:33:26] [MPQ][DIAG] frozen=True
+[2026-03-23 08:33:26] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-23 08:33:26] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-23 08:33:26] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-23 08:33:26] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-23 08:33:26] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX03.blp
+[2026-03-23 08:33:26] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX06.blp
+[2026-03-23 08:33:26] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX04.blp
+[2026-03-23 08:33:26] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX01.blp
+[2026-03-23 08:33:26] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX02.blp
+[2026-03-23 08:33:26] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-23 08:33:26] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX05.blp
+[2026-03-23 08:33:26] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX07.blp
+[2026-03-23 08:33:26] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX08.blp
+[2026-03-23 08:33:26] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX09.blp
+[2026-03-23 08:33:26] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-23 08:33:26] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-23 08:33:26] [MPQ][DIAG]   shared_open=True
+[2026-03-23 08:33:26] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-23 08:33:26] [MPQ][DIAG]   shared_open=True
+[2026-03-23 08:33:26] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-23 08:33:26] [MPQ][DIAG]   shared_open=True
+[2026-03-23 08:33:26] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-23 08:33:27] [MPQ][DIAG]   shared_open=True
+[2026-03-23 08:33:27] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-23 08:33:27] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX00.blp
+[2026-03-23 08:33:56] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-23 08:33:56] [MPQ][DIAG] frozen=True
+[2026-03-23 08:33:56] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-23 08:33:56] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX01.blp
+[2026-03-23 08:33:56] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX04.blp
+[2026-03-23 08:33:56] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX03.blp
+[2026-03-23 08:33:56] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX02.blp
+[2026-03-23 08:33:56] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-23 08:33:56] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX08.blp
+[2026-03-23 08:33:56] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX07.blp
+[2026-03-23 08:33:56] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX05.blp
+[2026-03-23 08:33:56] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX09.blp
+[2026-03-23 08:33:56] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX06.blp
+[2026-03-23 08:33:56] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-23 08:33:56] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-23 08:33:56] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-23 08:33:56] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-23 08:33:56] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-23 08:33:56] [MPQ][DIAG]   shared_open=True
+[2026-03-23 08:33:56] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-23 08:33:56] [MPQ][DIAG]   shared_open=True
+[2026-03-23 08:33:56] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-23 08:33:56] [MPQ][DIAG]   shared_open=True
+[2026-03-23 08:33:56] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-23 08:33:56] [MPQ][DIAG]   shared_open=True
+[2026-03-23 08:33:56] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-23 08:33:56] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX00.blp
+[2026-03-23 08:37:41] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-23 08:37:41] [MPQ][DIAG] frozen=True
+[2026-03-23 08:37:41] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-23 08:37:41] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-23 08:37:41] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-23 08:37:41] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX01.blp
+[2026-03-23 08:37:41] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX03.blp
+[2026-03-23 08:37:41] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX07.blp
+[2026-03-23 08:37:41] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX04.blp
+[2026-03-23 08:37:41] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX06.blp
+[2026-03-23 08:37:41] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX05.blp
+[2026-03-23 08:37:41] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-23 08:37:41] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX08.blp
+[2026-03-23 08:37:41] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX02.blp
+[2026-03-23 08:37:41] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX09.blp
+[2026-03-23 08:37:41] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-23 08:37:41] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-23 08:37:41] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-23 08:37:41] [MPQ][DIAG]   shared_open=True
+[2026-03-23 08:37:41] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-23 08:37:41] [MPQ][DIAG]   shared_open=True
+[2026-03-23 08:37:41] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-23 08:37:41] [MPQ][DIAG]   shared_open=True
+[2026-03-23 08:37:41] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-23 08:37:42] [MPQ][DIAG]   shared_open=True
+[2026-03-23 08:37:42] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-23 08:37:42] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX00.blp
+[2026-03-23 08:43:09] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-23 08:43:09] [MPQ][DIAG] frozen=True
+[2026-03-23 08:43:09] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-23 08:43:09] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-23 08:43:09] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-23 08:43:09] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-23 08:43:09] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-23 08:43:09] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-23 08:43:09] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-23 08:43:09] [MPQ][DIAG]   shared_open=True
+[2026-03-23 08:43:09] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-23 08:43:09] [MPQ][DIAG]   shared_open=True
+[2026-03-23 08:43:09] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-23 08:43:09] [MPQ][DIAG]   shared_open=True
+[2026-03-23 08:43:09] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-23 08:43:09] [MPQ][DIAG]   shared_open=True
+[2026-03-23 08:43:09] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-23 08:43:09] ✅ 从MPQ加载资源: War3.mpq -> Textures\white.blp
+[2026-03-23 11:16:13] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-23 11:16:13] [MPQ][DIAG] frozen=True
+[2026-03-23 11:16:13] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-23 11:16:13] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-23 11:16:13] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-23 11:16:13] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-23 11:16:13] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-23 11:16:13] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-23 11:16:13] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-23 11:16:13] [MPQ][DIAG]   shared_open=True
+[2026-03-23 11:16:13] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-23 11:16:13] [MPQ][DIAG]   shared_open=True
+[2026-03-23 11:16:13] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-23 11:16:13] [MPQ][DIAG]   shared_open=True
+[2026-03-23 11:16:13] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-23 11:16:13] [MPQ][DIAG]   shared_open=True
+[2026-03-23 11:16:13] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-23 11:16:13] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\学员问题模型\25\111\9asrbody_0.blp
+[2026-03-23 14:29:54] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-23 14:29:54] [MPQ][DIAG] frozen=True
+[2026-03-23 14:29:54] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-23 14:29:54] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-23 14:29:54] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-23 14:29:54] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX02.blp
+[2026-03-23 14:29:54] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX01.blp
+[2026-03-23 14:29:54] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-23 14:29:54] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX09.blp
+[2026-03-23 14:29:54] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX03.blp
+[2026-03-23 14:29:54] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX06.blp
+[2026-03-23 14:29:54] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX08.blp
+[2026-03-23 14:29:54] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX05.blp
+[2026-03-23 14:29:54] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX07.blp
+[2026-03-23 14:29:54] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX04.blp
+[2026-03-23 14:29:54] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-23 14:29:54] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-23 14:29:54] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-23 14:29:54] [MPQ][DIAG]   shared_open=True
+[2026-03-23 14:29:54] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-23 14:29:54] [MPQ][DIAG]   shared_open=True
+[2026-03-23 14:29:54] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-23 14:29:55] [MPQ][DIAG]   shared_open=True
+[2026-03-23 14:29:55] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-23 14:29:55] [MPQ][DIAG]   shared_open=True
+[2026-03-23 14:29:55] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-23 14:29:55] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX00.blp
+[2026-03-23 14:30:42] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-23 14:30:42] [MPQ][DIAG] frozen=True
+[2026-03-23 14:30:42] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-23 14:30:42] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-23 14:30:42] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-23 14:30:42] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-23 14:30:42] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX02.blp
+[2026-03-23 14:30:42] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX03.blp
+[2026-03-23 14:30:42] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX04.blp
+[2026-03-23 14:30:42] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX01.blp
+[2026-03-23 14:30:42] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX05.blp
+[2026-03-23 14:30:42] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX07.blp
+[2026-03-23 14:30:42] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-23 14:30:42] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX08.blp
+[2026-03-23 14:30:42] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX06.blp
+[2026-03-23 14:30:42] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX09.blp
+[2026-03-23 14:30:42] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-23 14:30:42] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-23 14:30:42] [MPQ][DIAG]   shared_open=True
+[2026-03-23 14:30:42] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-23 14:30:42] [MPQ][DIAG]   shared_open=True
+[2026-03-23 14:30:42] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-23 14:30:43] [MPQ][DIAG]   shared_open=True
+[2026-03-23 14:30:43] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-23 14:30:43] [MPQ][DIAG]   shared_open=True
+[2026-03-23 14:30:43] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-23 14:30:43] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX00.blp
+[2026-03-23 14:36:57] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-23 14:36:57] [MPQ][DIAG] frozen=True
+[2026-03-23 14:36:57] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-23 14:36:57] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-23 14:36:57] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-23 14:36:57] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX02.blp
+[2026-03-23 14:36:57] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX01.blp
+[2026-03-23 14:36:57] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-23 14:36:57] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX03.blp
+[2026-03-23 14:36:57] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX04.blp
+[2026-03-23 14:36:57] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX05.blp
+[2026-03-23 14:36:57] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX07.blp
+[2026-03-23 14:36:57] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX06.blp
+[2026-03-23 14:36:57] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX08.blp
+[2026-03-23 14:36:57] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-23 14:36:57] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX09.blp
+[2026-03-23 14:36:57] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-23 14:36:57] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-23 14:36:57] [MPQ][DIAG]   shared_open=True
+[2026-03-23 14:36:57] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-23 14:36:57] [MPQ][DIAG]   shared_open=True
+[2026-03-23 14:36:57] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-23 14:36:57] [MPQ][DIAG]   shared_open=True
+[2026-03-23 14:36:57] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-23 14:36:57] [MPQ][DIAG]   shared_open=True
+[2026-03-23 14:36:57] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-23 14:36:57] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX00.blp
+[2026-03-23 14:45:19] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-23 14:45:19] [MPQ][DIAG] frozen=True
+[2026-03-23 14:45:19] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-23 14:45:19] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-23 14:45:19] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-23 14:45:19] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX01.blp
+[2026-03-23 14:45:19] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX02.blp
+[2026-03-23 14:45:19] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX04.blp
+[2026-03-23 14:45:19] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-23 14:45:19] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX03.blp
+[2026-03-23 14:45:19] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX05.blp
+[2026-03-23 14:45:19] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX07.blp
+[2026-03-23 14:45:19] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX06.blp
+[2026-03-23 14:45:19] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX08.blp
+[2026-03-23 14:45:19] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX09.blp
+[2026-03-23 14:45:19] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-23 14:45:19] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-23 14:45:19] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-23 14:45:19] [MPQ][DIAG]   shared_open=True
+[2026-03-23 14:45:19] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-23 14:45:19] [MPQ][DIAG]   shared_open=True
+[2026-03-23 14:45:19] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-23 14:45:19] [MPQ][DIAG]   shared_open=True
+[2026-03-23 14:45:19] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-23 14:45:19] [MPQ][DIAG]   shared_open=True
+[2026-03-23 14:45:19] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-23 14:45:19] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX00.blp
+[2026-03-23 15:26:09] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-23 15:26:09] [MPQ][DIAG] frozen=True
+[2026-03-23 15:26:09] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-23 15:26:09] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-23 15:26:09] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-23 15:26:09] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX02.blp
+[2026-03-23 15:26:09] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX01.blp
+[2026-03-23 15:26:09] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-23 15:26:09] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX05.blp
+[2026-03-23 15:26:09] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX07.blp
+[2026-03-23 15:26:09] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX03.blp
+[2026-03-23 15:26:09] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX04.blp
+[2026-03-23 15:26:09] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX06.blp
+[2026-03-23 15:26:09] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX08.blp
+[2026-03-23 15:26:09] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX09.blp
+[2026-03-23 15:26:09] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-23 15:26:09] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-23 15:26:09] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-23 15:26:09] [MPQ][DIAG]   shared_open=True
+[2026-03-23 15:26:09] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-23 15:26:09] [MPQ][DIAG]   shared_open=True
+[2026-03-23 15:26:09] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-23 15:26:09] [MPQ][DIAG]   shared_open=True
+[2026-03-23 15:26:09] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-23 15:26:10] [MPQ][DIAG]   shared_open=True
+[2026-03-23 15:26:10] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-23 15:26:10] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX00.blp
+[2026-03-23 15:32:37] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-23 15:32:37] [MPQ][DIAG] frozen=True
+[2026-03-23 15:32:37] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-23 15:32:37] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-23 15:32:37] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-23 15:32:37] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-23 15:32:37] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX04.blp
+[2026-03-23 15:32:37] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX05.blp
+[2026-03-23 15:32:37] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX01.blp
+[2026-03-23 15:32:37] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-23 15:32:37] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX03.blp
+[2026-03-23 15:32:37] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX02.blp
+[2026-03-23 15:32:37] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX06.blp
+[2026-03-23 15:32:37] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX08.blp
+[2026-03-23 15:32:37] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX09.blp
+[2026-03-23 15:32:37] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX07.blp
+[2026-03-23 15:32:37] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-23 15:32:37] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-23 15:32:37] [MPQ][DIAG]   shared_open=True
+[2026-03-23 15:32:37] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-23 15:32:37] [MPQ][DIAG]   shared_open=True
+[2026-03-23 15:32:37] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-23 15:32:37] [MPQ][DIAG]   shared_open=True
+[2026-03-23 15:32:37] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-23 15:32:37] [MPQ][DIAG]   shared_open=True
+[2026-03-23 15:32:37] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-23 15:32:37] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX00.blp
+[2026-03-23 16:01:18] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-23 16:01:18] [MPQ][DIAG] frozen=True
+[2026-03-23 16:01:18] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-23 16:01:18] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-23 16:01:18] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX01.blp
+[2026-03-23 16:01:18] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-23 16:01:18] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX03.blp
+[2026-03-23 16:01:18] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-23 16:01:18] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-23 16:01:18] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX06.blp
+[2026-03-23 16:01:18] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX02.blp
+[2026-03-23 16:01:18] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX05.blp
+[2026-03-23 16:01:18] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-23 16:01:18] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX04.blp
+[2026-03-23 16:01:18] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX07.blp
+[2026-03-23 16:01:18] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX08.blp
+[2026-03-23 16:01:18] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX09.blp
+[2026-03-23 16:01:18] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-23 16:01:18] [MPQ][DIAG]   shared_open=True
+[2026-03-23 16:01:18] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-23 16:01:18] [MPQ][DIAG]   shared_open=True
+[2026-03-23 16:01:18] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-23 16:01:19] [MPQ][DIAG]   shared_open=True
+[2026-03-23 16:01:19] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-23 16:01:19] [MPQ][DIAG]   shared_open=True
+[2026-03-23 16:01:19] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-23 16:01:19] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\君临天下\君临天下\CH_JLTX00.blp
+[2026-03-23 16:02:31] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-23 16:02:31] [MPQ][DIAG] frozen=True
+[2026-03-23 16:02:31] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-23 16:02:31] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-23 16:02:31] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-23 16:02:31] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-23 16:02:31] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-23 16:02:31] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-23 16:02:31] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-23 16:02:31] [MPQ][DIAG]   shared_open=True
+[2026-03-23 16:02:31] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-23 16:02:31] [MPQ][DIAG]   shared_open=True
+[2026-03-23 16:02:31] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-23 16:02:31] [MPQ][DIAG]   shared_open=True
+[2026-03-23 16:02:31] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-23 16:02:31] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: CH_JLTX02.blp
+[2026-03-23 16:02:31] [MPQ][DIAG]   shared_open=True
+[2026-03-23 16:02:31] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: CH_JLTX06.blp
+[2026-03-23 16:02:31] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: CH_JLTX05.blp
+[2026-03-23 16:02:31] ❌ 未找到资源: CH_JLTX06.blp
+[2026-03-23 16:02:31] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: CH_JLTX01.blp
+[2026-03-23 16:02:31] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: CH_JLTX08.blp
+[2026-03-23 16:02:31] ❌ 未找到资源: CH_JLTX01.blp
+[2026-03-23 16:02:31] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: CH_JLTX04.blp
+[2026-03-23 16:02:31] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: CH_JLTX09.blp
+[2026-03-23 16:02:31] ❌ 未找到资源: CH_JLTX04.blp
+[2026-03-23 16:02:31] ❌ 未找到资源: CH_JLTX02.blp
+[2026-03-23 16:02:31] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: CH_JLTX07.blp
+[2026-03-23 16:02:31]    当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-23 16:02:31] ❌ 未找到资源: CH_JLTX05.blp
+[2026-03-23 16:02:31] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: CH_JLTX03.blp
+[2026-03-23 16:02:31]    当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-23 16:02:31] ❌ 未找到资源: CH_JLTX08.blp
+[2026-03-23 16:02:31] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-23 16:02:31]    当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-23 16:02:31] ❌ 未找到资源: CH_JLTX09.blp
+[2026-03-23 16:02:31]    当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-23 16:02:31] ❌ 未找到资源: CH_JLTX07.blp
+[2026-03-23 16:02:31]    当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-23 16:02:31] ❌ 未找到资源: CH_JLTX03.blp
+[2026-03-23 16:02:31]    当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-23 16:02:31]    当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-23 16:02:31]    当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-23 16:02:31]    当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-23 16:02:31] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: CH_JLTX00.blp
+[2026-03-23 16:02:31] ❌ 未找到资源: CH_JLTX00.blp
+[2026-03-23 16:02:31]    当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-24 09:13:35] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-24 09:13:35] [MPQ][DIAG] frozen=True
+[2026-03-24 09:13:35] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-24 09:13:35] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-24 09:13:35] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-24 09:13:35] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-24 09:13:35] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-24 09:13:35] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-24 09:13:35] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-24 09:13:35] [MPQ][DIAG]   shared_open=True
+[2026-03-24 09:13:35] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-24 09:13:35] [MPQ][DIAG]   shared_open=True
+[2026-03-24 09:13:35] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-24 09:13:35] [MPQ][DIAG]   shared_open=True
+[2026-03-24 09:13:35] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-24 09:13:35] [MPQ][DIAG]   shared_open=True
+[2026-03-24 09:13:35] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-24 09:13:35] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\test\war3mapImported\1.blp
+[2026-03-24 15:30:49] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-24 15:30:49] [MPQ][DIAG] frozen=True
+[2026-03-24 15:30:49] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-24 15:30:49] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-24 15:30:49] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-24 15:30:49] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-24 15:30:49] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-24 15:30:49] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-24 15:30:49] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-24 15:30:49] [MPQ][DIAG]   shared_open=True
+[2026-03-24 15:30:49] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-24 15:30:49] [MPQ][DIAG]   shared_open=True
+[2026-03-24 15:30:49] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-24 15:30:49] [MPQ][DIAG]   shared_open=True
+[2026-03-24 15:30:49] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-24 15:30:49] ✅ 从MPQ加载资源: War3.mpq -> Textures\KeeperVines.blp
+[2026-03-24 15:30:49] [MPQ][DIAG]   shared_open=True
+[2026-03-24 15:30:49] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamGlow\TeamGlow00.blp
+[2026-03-24 15:30:49] ✅ 从MPQ加载资源: War3.mpq -> Textures\Flare.blp
+[2026-03-24 15:30:49] ✅ 从MPQ加载资源: War3.mpq -> Textures\Clouds32_anim.blp
+[2026-03-24 15:30:49] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-24 15:30:49] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-03-24 15:30:49] ✅ 从MPQ加载资源: War3.mpq -> Textures\Keeperofthegrove.blp
+[2026-03-25 09:24:59] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-25 09:24:59] [MPQ][DIAG] frozen=True
+[2026-03-25 09:24:59] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-25 09:24:59] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-25 09:24:59] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-25 09:24:59] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-25 09:24:59] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-25 09:24:59] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-25 09:24:59] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-25 09:24:59] [MPQ][DIAG]   shared_open=True
+[2026-03-25 09:24:59] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-25 09:24:59] [MPQ][DIAG]   shared_open=True
+[2026-03-25 09:24:59] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-25 09:24:59] [MPQ][DIAG]   shared_open=True
+[2026-03-25 09:24:59] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-25 09:24:59] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: lambert2SG_Base_color.blp
+[2026-03-25 09:24:59] [MPQ][DIAG]   shared_open=True
+[2026-03-25 09:24:59] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-25 09:24:59] ❌ 未找到资源: lambert2SG_Base_color.blp
+[2026-03-25 09:24:59]    当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-25 09:24:59] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: initialShadingGroup_2D_View.blp
+[2026-03-25 09:24:59] ❌ 未找到资源: initialShadingGroup_2D_View.blp
+[2026-03-25 09:24:59]    当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-25 09:24:59] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: Miku_Christmas_diff_1.blp
+[2026-03-25 09:24:59] ❌ 未找到资源: Miku_Christmas_diff_1.blp
+[2026-03-25 09:24:59]    当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-25 09:27:45] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-25 09:27:45] [MPQ][DIAG] frozen=True
+[2026-03-25 09:27:45] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-25 09:27:45] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-25 09:27:45] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-25 09:27:45] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-25 09:27:45] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-25 09:27:45] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\学员问题模型\克苏鲁\新建文件夹4\2.blp
+[2026-03-25 09:27:45] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-25 09:27:45] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-25 09:27:45] [MPQ][DIAG]   shared_open=True
+[2026-03-25 09:27:45] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-25 09:27:45] [MPQ][DIAG]   shared_open=True
+[2026-03-25 09:27:45] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-25 09:27:45] [MPQ][DIAG]   shared_open=True
+[2026-03-25 09:27:45] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-25 09:27:46] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: lambert2SG_Base_color.blp
+[2026-03-25 09:27:46] [MPQ][DIAG]   shared_open=True
+[2026-03-25 09:27:46] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-25 09:27:46] ❌ 未找到资源: lambert2SG_Base_color.blp
+[2026-03-25 09:27:46]    当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-25 09:27:46] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\学员问题模型\克苏鲁\新建文件夹4\1.blp
+[2026-03-25 09:37:16] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-25 09:37:16] [MPQ][DIAG] frozen=True
+[2026-03-25 09:37:16] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-25 09:37:16] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-25 09:37:16] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-25 09:37:16] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-25 09:37:16] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-25 09:37:16] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\学员问题模型\克苏鲁\新建文件夹4\2.blp
+[2026-03-25 09:37:16] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-25 09:37:16] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-25 09:37:16] [MPQ][DIAG]   shared_open=True
+[2026-03-25 09:37:16] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-25 09:37:16] [MPQ][DIAG]   shared_open=True
+[2026-03-25 09:37:16] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-25 09:37:16] [MPQ][DIAG]   shared_open=True
+[2026-03-25 09:37:16] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-25 09:37:16] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: lambert2SG_Base_color.blp
+[2026-03-25 09:37:16] [MPQ][DIAG]   shared_open=True
+[2026-03-25 09:37:16] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-25 09:37:16] ❌ 未找到资源: lambert2SG_Base_color.blp
+[2026-03-25 09:37:16]    当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-25 09:37:16] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\学员问题模型\克苏鲁\新建文件夹4\1.blp
+[2026-03-25 09:42:51] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-25 09:42:51] [MPQ][DIAG] frozen=True
+[2026-03-25 09:42:51] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-25 09:42:51] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-25 09:42:51] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-25 09:42:51] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\学员问题模型\克苏鲁\新建文件夹4\2.blp
+[2026-03-25 09:42:51] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-25 09:42:51] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-25 09:42:51] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-25 09:42:51] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-25 09:42:51] [MPQ][DIAG]   shared_open=True
+[2026-03-25 09:42:51] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-25 09:42:51] [MPQ][DIAG]   shared_open=True
+[2026-03-25 09:42:51] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-25 09:42:51] [MPQ][DIAG]   shared_open=True
+[2026-03-25 09:42:51] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-25 09:42:51] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: lambert2SG_Base_color.blp
+[2026-03-25 09:42:51] [MPQ][DIAG]   shared_open=True
+[2026-03-25 09:42:51] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-25 09:42:51] ❌ 未找到资源: lambert2SG_Base_color.blp
+[2026-03-25 09:42:51]    当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-25 09:42:51] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\学员问题模型\克苏鲁\新建文件夹4\1.blp
+[2026-03-25 17:05:59] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-25 17:05:59] [MPQ][DIAG] frozen=True
+[2026-03-25 17:05:59] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-25 17:05:59] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-25 17:05:59] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-25 17:05:59] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-25 17:05:59] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-25 17:05:59] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-25 17:05:59] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-25 17:05:59] [MPQ][DIAG]   shared_open=True
+[2026-03-25 17:05:59] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-25 17:05:59] [MPQ][DIAG]   shared_open=True
+[2026-03-25 17:05:59] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-25 17:05:59] [MPQ][DIAG]   shared_open=True
+[2026-03-25 17:05:59] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-25 17:05:59] [MPQ][DIAG]   shared_open=True
+[2026-03-25 17:05:59] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-25 17:05:59] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: 1.blp
+[2026-03-25 17:05:59] ❌ 未找到资源: 1.blp
+[2026-03-25 17:05:59]    当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-27 07:51:58] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-27 07:51:58] [MPQ][DIAG] frozen=True
+[2026-03-27 07:51:58] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-27 07:51:58] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-27 07:51:58] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-27 07:51:58] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-27 07:51:58] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-27 07:51:58] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-27 07:51:58] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\学员问题模型\克苏鲁\新建文件夹4\2.blp
+[2026-03-27 07:51:58] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-27 07:51:58] [MPQ][DIAG]   shared_open=True
+[2026-03-27 07:51:58] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-27 07:51:58] [MPQ][DIAG]   shared_open=True
+[2026-03-27 07:51:58] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-27 07:51:58] [MPQ][DIAG]   shared_open=True
+[2026-03-27 07:51:58] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-27 07:51:58] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: lambert2SG_Base_color.blp
+[2026-03-27 07:51:58] [MPQ][DIAG]   shared_open=True
+[2026-03-27 07:51:58] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-27 07:51:58] ❌ 未找到资源: lambert2SG_Base_color.blp
+[2026-03-27 07:51:58]    当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-27 07:51:58] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\学员问题模型\克苏鲁\新建文件夹4\1.blp
+[2026-03-27 07:54:34] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-27 07:54:34] [MPQ][DIAG] frozen=True
+[2026-03-27 07:54:34] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-27 07:54:34] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-27 07:54:34] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-27 07:54:34] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-27 07:54:34] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-27 07:54:34] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-27 07:54:34] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-27 07:54:34] [MPQ][DIAG]   shared_open=True
+[2026-03-27 07:54:34] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-27 07:54:34] [MPQ][DIAG]   shared_open=True
+[2026-03-27 07:54:34] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-27 07:54:34] [MPQ][DIAG]   shared_open=True
+[2026-03-27 07:54:34] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-27 07:54:34] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: lambert2SG_Base_color.blp
+[2026-03-27 07:54:34] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: initialShadingGroup_2D_View.blp
+[2026-03-27 07:54:34] [MPQ][DIAG]   shared_open=True
+[2026-03-27 07:54:34] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-27 07:54:34] ❌ 未找到资源: lambert2SG_Base_color.blp
+[2026-03-27 07:54:34]    当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-27 07:54:34] ❌ 未找到资源: initialShadingGroup_2D_View.blp
+[2026-03-27 07:54:34]    当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-27 07:54:34] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\学员问题模型\克苏鲁\新建文件夹4\1.blp
+[2026-03-27 08:10:37] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-27 08:10:37] [MPQ][DIAG] frozen=True
+[2026-03-27 08:10:37] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-27 08:10:37] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-27 08:10:37] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-27 08:10:37] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-27 08:10:37] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-27 08:10:37] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-27 08:10:37] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-27 08:10:37] [MPQ][DIAG]   shared_open=True
+[2026-03-27 08:10:37] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-27 08:10:37] [MPQ][DIAG]   shared_open=True
+[2026-03-27 08:10:37] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-27 08:10:37] [MPQ][DIAG]   shared_open=True
+[2026-03-27 08:10:37] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-27 08:10:37] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: lambert2SG_Base_color.blp
+[2026-03-27 08:10:37] [MPQ][DIAG]   shared_open=True
+[2026-03-27 08:10:37] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-27 08:10:37] ❌ 未找到资源: lambert2SG_Base_color.blp
+[2026-03-27 08:10:37] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: initialShadingGroup_2D_View.blp
+[2026-03-27 08:10:37]    当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-27 08:10:37] ❌ 未找到资源: initialShadingGroup_2D_View.blp
+[2026-03-27 08:10:37]    当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-27 08:10:37] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\学员问题模型\克苏鲁\新建文件夹4\1.blp
+[2026-03-31 10:30:19] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-31 10:30:19] [MPQ][DIAG] frozen=True
+[2026-03-31 10:30:19] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-31 10:30:19] [MPQ][DIAG] cwd=D:\HHXM\人生脚步模型编辑器
+[2026-03-31 10:30:19] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-31 10:30:19] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-31 10:30:19] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-31 10:30:19] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-31 10:30:19] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-31 10:30:19] [MPQ][DIAG]   shared_open=True
+[2026-03-31 10:30:19] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-31 10:30:19] [MPQ][DIAG]   shared_open=True
+[2026-03-31 10:30:19] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-31 10:30:19] [MPQ][DIAG]   shared_open=True
+[2026-03-31 10:30:19] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-31 10:30:20] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: initialShadingGroup_2D_View.blp
+[2026-03-31 10:30:20] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: lambert2SG_Base_color.blp
+[2026-03-31 10:30:20] [MPQ][DIAG]   shared_open=True
+[2026-03-31 10:30:20] ❌ 未找到资源: initialShadingGroup_2D_View.blp
+[2026-03-31 10:30:20]    当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-31 10:30:20] ❌ 未找到资源: lambert2SG_Base_color.blp
+[2026-03-31 10:30:20]    当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-31 10:30:20] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-31 10:30:20] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\学员问题模型\克苏鲁\新建文件夹4\1.blp
+[2026-03-31 15:31:50] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-31 15:31:50] [MPQ][DIAG] frozen=True
+[2026-03-31 15:31:50] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-31 15:31:50] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-31 15:31:50] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-31 15:31:50] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-31 15:31:50] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-31 15:31:50] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-31 15:31:50] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-31 15:31:50] [MPQ][DIAG]   shared_open=True
+[2026-03-31 15:31:50] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-31 15:31:50] [MPQ][DIAG]   shared_open=True
+[2026-03-31 15:31:50] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-31 15:31:50] [MPQ][DIAG]   shared_open=True
+[2026-03-31 15:31:50] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-31 15:31:50] [MPQ][DIAG]   shared_open=True
+[2026-03-31 15:31:50] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-31 15:31:50] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\破面模型楼\破面模型楼\1.blp
+[2026-03-31 15:35:07] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-31 15:35:07] [MPQ][DIAG] frozen=True
+[2026-03-31 15:35:07] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-31 15:35:07] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-31 15:35:07] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-31 15:35:07] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-31 15:35:07] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-31 15:35:07] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-31 15:35:07] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-31 15:35:07] [MPQ][DIAG]   shared_open=True
+[2026-03-31 15:35:07] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-31 15:35:07] [MPQ][DIAG]   shared_open=True
+[2026-03-31 15:35:07] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-31 15:35:07] [MPQ][DIAG]   shared_open=True
+[2026-03-31 15:35:07] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-31 15:35:07] [MPQ][DIAG]   shared_open=True
+[2026-03-31 15:35:07] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-31 15:35:07] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\破面模型楼\破面模型楼\1.blp
+[2026-03-31 15:37:05] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-31 15:37:05] [MPQ][DIAG] frozen=True
+[2026-03-31 15:37:05] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-31 15:37:05] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-31 15:37:05] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-31 15:37:05] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-31 15:37:05] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-31 15:37:05] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-31 15:37:05] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-31 15:37:05] [MPQ][DIAG]   shared_open=True
+[2026-03-31 15:37:05] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-31 15:37:05] [MPQ][DIAG]   shared_open=True
+[2026-03-31 15:37:05] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-31 15:37:05] [MPQ][DIAG]   shared_open=True
+[2026-03-31 15:37:05] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-31 15:37:05] [MPQ][DIAG]   shared_open=True
+[2026-03-31 15:37:05] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-31 15:37:05] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\破面模型楼\破面模型楼\1.blp
+[2026-03-31 15:44:15] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-31 15:44:15] [MPQ][DIAG] frozen=True
+[2026-03-31 15:44:15] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-31 15:44:15] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-31 15:44:15] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-31 15:44:15] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-31 15:44:15] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-31 15:44:15] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-31 15:44:15] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-31 15:44:15] [MPQ][DIAG]   shared_open=True
+[2026-03-31 15:44:15] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-31 15:44:15] [MPQ][DIAG]   shared_open=True
+[2026-03-31 15:44:15] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-31 15:44:15] [MPQ][DIAG]   shared_open=True
+[2026-03-31 15:44:15] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-31 15:44:15] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: initialShadingGroup_2D_View.blp
+[2026-03-31 15:44:15] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: lambert2SG_Base_color.blp
+[2026-03-31 15:44:15] [MPQ][DIAG]   shared_open=True
+[2026-03-31 15:44:15] ❌ 未找到资源: initialShadingGroup_2D_View.blp
+[2026-03-31 15:44:15] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-31 15:44:15] ❌ 未找到资源: lambert2SG_Base_color.blp
+[2026-03-31 15:44:15]    当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-31 15:44:15]    当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-31 15:44:15] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\破面模型楼\破面模型楼\1.blp
+[2026-03-31 15:45:21] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-31 15:45:21] [MPQ][DIAG] frozen=True
+[2026-03-31 15:45:21] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-31 15:45:21] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-31 15:45:21] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-31 15:45:21] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-31 15:45:21] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-31 15:45:21] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-31 15:45:21] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-31 15:45:21] [MPQ][DIAG]   shared_open=True
+[2026-03-31 15:45:21] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-31 15:45:21] [MPQ][DIAG]   shared_open=True
+[2026-03-31 15:45:21] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-31 15:45:21] [MPQ][DIAG]   shared_open=True
+[2026-03-31 15:45:21] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-31 15:45:21] [MPQ][DIAG]   shared_open=True
+[2026-03-31 15:45:21] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-31 15:45:21] ✅ 从MPQ加载资源: War3x.mpq -> Textures\Clouds8x8Fire.blp
+[2026-03-31 15:54:24] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-31 15:54:24] [MPQ][DIAG] frozen=True
+[2026-03-31 15:54:24] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-31 15:54:24] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-31 15:54:24] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-31 15:54:24] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-31 15:54:24] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-31 15:54:24] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-31 15:54:24] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-31 15:54:24] [MPQ][DIAG]   shared_open=True
+[2026-03-31 15:54:24] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-31 15:54:24] [MPQ][DIAG]   shared_open=True
+[2026-03-31 15:54:24] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-31 15:54:24] [MPQ][DIAG]   shared_open=True
+[2026-03-31 15:54:24] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-31 15:54:24] [MPQ][DIAG]   shared_open=True
+[2026-03-31 15:54:24] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-31 15:54:24] ✅ 从MPQ加载资源: War3.mpq -> Textures\white.blp                                                                                                                                                                                                                HB
+[2026-03-31 16:07:08] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-31 16:07:08] [MPQ][DIAG] frozen=True
+[2026-03-31 16:07:08] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-31 16:07:08] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-31 16:07:08] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-31 16:07:08] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-31 16:07:08] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-31 16:07:08] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-31 16:07:08] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-31 16:07:08] [MPQ][DIAG]   shared_open=True
+[2026-03-31 16:07:08] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-31 16:07:08] [MPQ][DIAG]   shared_open=True
+[2026-03-31 16:07:08] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-31 16:07:08] [MPQ][DIAG]   shared_open=True
+[2026-03-31 16:07:08] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-31 16:07:08] [MPQ][DIAG]   shared_open=True
+[2026-03-31 16:07:08] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-31 16:07:08] ✅ 从MPQ加载资源: War3.mpq -> Textures\white.blp                                                                                                                                                                                                                HB
+[2026-03-31 16:11:11] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-31 16:11:11] [MPQ][DIAG] frozen=True
+[2026-03-31 16:11:11] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-31 16:11:11] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-31 16:11:11] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-31 16:11:11] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-31 16:11:11] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-31 16:11:11] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-31 16:11:11] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-31 16:11:11] [MPQ][DIAG]   shared_open=True
+[2026-03-31 16:11:11] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-31 16:11:11] [MPQ][DIAG]   shared_open=True
+[2026-03-31 16:11:11] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-31 16:11:11] [MPQ][DIAG]   shared_open=True
+[2026-03-31 16:11:11] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-31 16:11:11] [MPQ][DIAG]   shared_open=True
+[2026-03-31 16:11:11] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-31 16:11:11] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\破面模型楼\破面模型楼\1.blp
+[2026-03-31 16:30:35] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-31 16:30:35] [MPQ][DIAG] frozen=True
+[2026-03-31 16:30:35] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-31 16:30:35] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-31 16:30:35] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-31 16:30:35] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-31 16:30:35] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-31 16:30:35] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-31 16:30:35] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-31 16:30:35] [MPQ][DIAG]   shared_open=True
+[2026-03-31 16:30:35] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-31 16:30:35] [MPQ][DIAG]   shared_open=True
+[2026-03-31 16:30:35] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-31 16:30:35] [MPQ][DIAG]   shared_open=True
+[2026-03-31 16:30:35] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-31 16:30:35] [MPQ][DIAG]   shared_open=True
+[2026-03-31 16:30:35] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-31 16:30:35] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: 1.blp         HB
+[2026-03-31 16:30:35] ❌ 未找到资源: 1.blp         HB
+[2026-03-31 16:30:35]    当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-31 16:57:34] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-31 16:57:34] [MPQ][DIAG] frozen=True
+[2026-03-31 16:57:34] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-31 16:57:34] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-31 16:57:34] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-31 16:57:34] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-31 16:57:34] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-31 16:57:34] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-31 16:57:34] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-31 16:57:34] [MPQ][DIAG]   shared_open=True
+[2026-03-31 16:57:34] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-31 16:57:34] [MPQ][DIAG]   shared_open=True
+[2026-03-31 16:57:34] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-31 16:57:34] [MPQ][DIAG]   shared_open=True
+[2026-03-31 16:57:34] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-31 16:57:34] [MPQ][DIAG]   shared_open=True
+[2026-03-31 16:57:34] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-31 16:57:34] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\破面模型楼\破面模型楼\1.blp
+[2026-03-31 17:34:53] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-31 17:34:53] [MPQ][DIAG] frozen=True
+[2026-03-31 17:34:53] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-31 17:34:53] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-31 17:34:53] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-31 17:34:53] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-31 17:34:53] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-31 17:34:53] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-31 17:34:53] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-31 17:34:53] [MPQ][DIAG]   shared_open=True
+[2026-03-31 17:34:53] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-31 17:34:53] [MPQ][DIAG]   shared_open=True
+[2026-03-31 17:34:53] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-31 17:34:53] [MPQ][DIAG]   shared_open=True
+[2026-03-31 17:34:53] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-31 17:34:53] ✅ 从MPQ加载资源: War3.mpq -> Textures\white.blp
+[2026-03-31 17:34:53] [MPQ][DIAG]   shared_open=True
+[2026-03-31 17:34:53] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-31 17:34:53] ✅ 从MPQ加载资源: War3.mpq -> Textures\white.blp
+[2026-03-31 17:35:21] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-31 17:35:21] [MPQ][DIAG] frozen=True
+[2026-03-31 17:35:21] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-31 17:35:21] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-31 17:35:21] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-31 17:35:21] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-31 17:35:21] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-31 17:35:21] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-31 17:35:21] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-31 17:35:21] [MPQ][DIAG]   shared_open=True
+[2026-03-31 17:35:21] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-31 17:35:21] [MPQ][DIAG]   shared_open=True
+[2026-03-31 17:35:21] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-31 17:35:21] [MPQ][DIAG]   shared_open=True
+[2026-03-31 17:35:21] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-31 17:35:21] ✅ 从MPQ加载资源: War3.mpq -> Textures\white.blp
+[2026-03-31 17:35:21] [MPQ][DIAG]   shared_open=True
+[2026-03-31 17:35:21] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-31 17:35:21] ✅ 从MPQ加载资源: War3.mpq -> Textures\white.blp
+[2026-03-31 17:35:59] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-31 17:35:59] [MPQ][DIAG] frozen=True
+[2026-03-31 17:35:59] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-31 17:35:59] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-31 17:35:59] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-31 17:35:59] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-31 17:35:59] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-31 17:35:59] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-31 17:35:59] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-31 17:35:59] [MPQ][DIAG]   shared_open=True
+[2026-03-31 17:35:59] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-31 17:35:59] [MPQ][DIAG]   shared_open=True
+[2026-03-31 17:35:59] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-31 17:36:00] [MPQ][DIAG]   shared_open=True
+[2026-03-31 17:36:00] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-31 17:36:00] ✅ 从MPQ加载资源: War3.mpq -> Textures\white.blp
+[2026-03-31 17:36:00] [MPQ][DIAG]   shared_open=True
+[2026-03-31 17:36:00] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-31 17:36:00] ✅ 从MPQ加载资源: War3.mpq -> Textures\white.blp
+[2026-03-31 17:50:52] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-31 17:50:52] [MPQ][DIAG] frozen=True
+[2026-03-31 17:50:52] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-31 17:50:52] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-31 17:50:52] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-31 17:50:52] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-31 17:50:52] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-31 17:50:52] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-31 17:50:52] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-31 17:50:52] [MPQ][DIAG]   shared_open=True
+[2026-03-31 17:50:52] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-31 17:50:52] [MPQ][DIAG]   shared_open=True
+[2026-03-31 17:50:52] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-31 17:50:52] [MPQ][DIAG]   shared_open=True
+[2026-03-31 17:50:52] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-31 17:50:52] [MPQ][DIAG]   shared_open=True
+[2026-03-31 17:50:52] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-31 17:50:52] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\破面模型楼\破面模型楼\1.blp
+[2026-03-31 17:52:45] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-03-31 17:52:45] [MPQ][DIAG] frozen=True
+[2026-03-31 17:52:45] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-03-31 17:52:45] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-03-31 17:52:45] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-03-31 17:52:45] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-03-31 17:52:45] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-03-31 17:52:45] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-03-31 17:52:45] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-03-31 17:52:45] [MPQ][DIAG]   shared_open=True
+[2026-03-31 17:52:45] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-03-31 17:52:45] [MPQ][DIAG]   shared_open=True
+[2026-03-31 17:52:45] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-03-31 17:52:45] [MPQ][DIAG]   shared_open=True
+[2026-03-31 17:52:45] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-03-31 17:52:45] [MPQ][DIAG]   shared_open=True
+[2026-03-31 17:52:45] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-03-31 17:52:45] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\破面模型楼\破面模型楼\1.blp
+[2026-04-01 11:10:23] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-04-01 11:10:23] [MPQ][DIAG] frozen=True
+[2026-04-01 11:10:23] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-04-01 11:10:23] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-04-01 11:10:23] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-04-01 11:10:23] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-04-01 11:10:23] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-04-01 11:10:23] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\学员问题模型\南念\女战士\Effect_suixing.blp
+[2026-04-01 11:10:23] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-04-01 11:10:23] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-04-01 11:10:23] [MPQ][DIAG]   shared_open=True
+[2026-04-01 11:10:23] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-04-01 11:10:23] [MPQ][DIAG]   shared_open=True
+[2026-04-01 11:10:23] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-04-01 11:10:23] [MPQ][DIAG]   shared_open=True
+[2026-04-01 11:10:23] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-04-01 11:10:23] [MPQ][DIAG]   shared_open=True
+[2026-04-01 11:10:23] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-04-01 11:10:23] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\学员问题模型\南念\女战士\1441_ChengYaoJin_D_512.blp
+[2026-04-01 12:14:14] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-04-01 12:14:14] [MPQ][DIAG] frozen=True
+[2026-04-01 12:14:14] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-04-01 12:14:14] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-04-01 12:14:14] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-04-01 12:14:14] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-04-01 12:14:14] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-04-01 12:14:14] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-04-01 12:14:14] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-04-01 12:14:14] [MPQ][DIAG]   shared_open=True
+[2026-04-01 12:14:14] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-04-01 12:14:14] [MPQ][DIAG]   shared_open=True
+[2026-04-01 12:14:14] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-04-01 12:14:14] [MPQ][DIAG]   shared_open=True
+[2026-04-01 12:14:14] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-04-01 12:14:14] [MPQ][DIAG]   shared_open=True
+[2026-04-01 12:14:14] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-04-01 12:14:14] ✅ 从MPQ加载资源: War3.mpq -> Textures\white.blp
+[2026-04-01 12:50:02] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-04-01 12:50:02] [MPQ][DIAG] frozen=True
+[2026-04-01 12:50:02] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-04-01 12:50:02] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-04-01 12:50:02] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-04-01 12:50:02] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-04-01 12:50:02] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-04-01 12:50:02] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-04-01 12:50:02] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-04-01 12:50:02] [MPQ][DIAG]   shared_open=True
+[2026-04-01 12:50:02] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-04-01 12:50:02] [MPQ][DIAG]   shared_open=True
+[2026-04-01 12:50:02] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-04-01 12:50:02] [MPQ][DIAG]   shared_open=True
+[2026-04-01 12:50:02] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-04-01 12:50:03] [MPQ][DIAG]   shared_open=True
+[2026-04-01 12:50:03] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-04-01 12:50:03] ✅ 从MPQ加载资源: War3.mpq -> Textures\white.blp
+[2026-04-01 12:53:44] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-04-01 12:53:44] [MPQ][DIAG] frozen=True
+[2026-04-01 12:53:44] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-04-01 12:53:44] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-04-01 12:53:44] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-04-01 12:53:44] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-04-01 12:53:44] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-04-01 12:53:44] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-04-01 12:53:44] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-04-01 12:53:44] [MPQ][DIAG]   shared_open=True
+[2026-04-01 12:53:44] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-04-01 12:53:44] [MPQ][DIAG]   shared_open=True
+[2026-04-01 12:53:44] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-04-01 12:53:44] [MPQ][DIAG]   shared_open=True
+[2026-04-01 12:53:44] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-04-01 12:53:44] [MPQ][DIAG]   shared_open=True
+[2026-04-01 12:53:44] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-04-01 12:53:44] ✅ 从MPQ加载资源: War3.mpq -> Textures\white.blp
+[2026-04-02 13:04:55] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-04-02 13:04:55] [MPQ][DIAG] frozen=True
+[2026-04-02 13:04:55] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-04-02 13:04:55] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-04-02 13:04:55] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-04-02 13:04:55] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-04-02 13:04:55] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-04-02 13:04:55] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-04-02 13:04:55] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-04-02 13:04:55] [MPQ][DIAG]   shared_open=True
+[2026-04-02 13:04:55] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-04-02 13:04:55] [MPQ][DIAG]   shared_open=True
+[2026-04-02 13:04:55] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-04-02 13:04:55] [MPQ][DIAG]   shared_open=True
+[2026-04-02 13:04:55] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-04-02 13:04:55] [MPQ][DIAG]   shared_open=True
+[2026-04-02 13:04:55] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-04-02 13:04:55] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\破面模型楼\破面模型楼\1.blp
+[2026-04-03 08:42:18] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-04-03 08:42:18] [MPQ][DIAG] frozen=True
+[2026-04-03 08:42:18] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-04-03 08:42:18] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-04-03 08:42:18] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\克劳斯9\war3mapImported\Hero_Clause_Eye_01_D(RGB).blp
+[2026-04-03 08:42:18] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-04-03 08:42:18] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\克劳斯9\war3mapImported\Hero_Clause_Vari05_Weapon_D(RGB) #12.blp
+[2026-04-03 08:42:18] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-04-03 08:42:18] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\克劳斯9\war3mapImported\Hero_Clause_Hair_03_D(RGB).blp
+[2026-04-03 08:42:18] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\克劳斯9\war3mapImported\Hero_Clause_Vari05_etc_D(RGB).blp
+[2026-04-03 08:42:18] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-04-03 08:42:18] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-04-03 08:42:18] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-04-03 08:42:18] [MPQ][DIAG]   shared_open=True
+[2026-04-03 08:42:18] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-04-03 08:42:18] [MPQ][DIAG]   shared_open=True
+[2026-04-03 08:42:18] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-04-03 08:42:18] [MPQ][DIAG]   shared_open=True
+[2026-04-03 08:42:18] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-04-03 08:42:18] ✅ 从MPQ加载资源: War3.mpq -> Textures\white.blp
+[2026-04-03 08:42:18] [MPQ][DIAG]   shared_open=True
+[2026-04-03 08:42:18] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-04-03 08:42:18] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\克劳斯9\war3mapImported\Hero_Clause_Vari05_Body01_D(RGB).blp
+[2026-04-03 08:52:23] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-04-03 08:52:23] [MPQ][DIAG] frozen=True
+[2026-04-03 08:52:23] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-04-03 08:52:23] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-04-03 08:52:23] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\克劳斯9\war3mapImported\Hero_Clause_Eye_01_D(RGB).blp
+[2026-04-03 08:52:23] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\克劳斯9\war3mapImported\Hero_Clause_Vari05_etc_D(RGB).blp
+[2026-04-03 08:52:23] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-04-03 08:52:23] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\克劳斯9\war3mapImported\Hero_Clause_Vari05_Weapon_D(RGB) #12.blp
+[2026-04-03 08:52:23] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\克劳斯9\war3mapImported\Hero_Clause_Hair_03_D(RGB).blp
+[2026-04-03 08:52:23] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-04-03 08:52:23] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-04-03 08:52:23] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-04-03 08:52:23] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-04-03 08:52:23] [MPQ][DIAG]   shared_open=True
+[2026-04-03 08:52:23] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-04-03 08:52:23] [MPQ][DIAG]   shared_open=True
+[2026-04-03 08:52:23] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-04-03 08:52:23] [MPQ][DIAG]   shared_open=True
+[2026-04-03 08:52:23] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-04-03 08:52:23] [MPQ][DIAG]   shared_open=True
+[2026-04-03 08:52:23] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-04-03 08:52:23] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\克劳斯9\war3mapImported\Hero_Clause_Vari05_Body01_D(RGB).blp
+[2026-04-03 09:03:46] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-04-03 09:03:46] [MPQ][DIAG] frozen=True
+[2026-04-03 09:03:46] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-04-03 09:03:46] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-04-03 09:03:46] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-04-03 09:03:46] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\克劳斯9\war3mapImported\Hero_Clause_Eye_01_D(RGB).blp
+[2026-04-03 09:03:46] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-04-03 09:03:46] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-04-03 09:03:46] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\克劳斯9\war3mapImported\Hero_Clause_Hair_03_D(RGB).blp
+[2026-04-03 09:03:46] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\克劳斯9\war3mapImported\Hero_Clause_Vari05_Weapon_D(RGB) #12.blp
+[2026-04-03 09:03:46] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\克劳斯9\war3mapImported\Hero_Clause_Vari05_etc_D(RGB).blp
+[2026-04-03 09:03:46] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-04-03 09:03:46] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-04-03 09:03:46] [MPQ][DIAG]   shared_open=True
+[2026-04-03 09:03:46] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-04-03 09:03:46] [MPQ][DIAG]   shared_open=True
+[2026-04-03 09:03:46] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-04-03 09:03:46] [MPQ][DIAG]   shared_open=True
+[2026-04-03 09:03:46] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-04-03 09:03:46] [MPQ][DIAG]   shared_open=True
+[2026-04-03 09:03:46] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-04-03 09:03:46] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\克劳斯9\war3mapImported\Hero_Clause_Vari05_Body01_D(RGB).blp
+[2026-04-03 09:38:34] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-04-03 09:38:34] [MPQ][DIAG] frozen=True
+[2026-04-03 09:38:34] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-04-03 09:38:34] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-04-03 09:38:34] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-04-03 09:38:34] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-04-03 09:38:34] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-04-03 09:38:34] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-04-03 09:38:34] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-04-03 09:38:34] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\喇叭7\war3mapImported\Hero_Rehartna_Eye_01_D(RGB).blp
+[2026-04-03 09:38:34] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\喇叭7\war3mapImported\Hero_Rehartna_Hair_01_D(RGB).blp
+[2026-04-03 09:38:34] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\喇叭7\war3mapImported\Hero_Rehartna_Vari04_Body_D(RGB).blp
+[2026-04-03 09:38:34] [MPQ][DIAG]   shared_open=True
+[2026-04-03 09:38:34] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-04-03 09:38:34] [MPQ][DIAG]   shared_open=True
+[2026-04-03 09:38:34] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-04-03 09:38:34] [MPQ][DIAG]   shared_open=True
+[2026-04-03 09:38:34] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-04-03 09:38:34] [MPQ][DIAG]   shared_open=True
+[2026-04-03 09:38:34] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-04-03 09:38:34] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\喇叭7\war3mapImported\Hero_Rehartna_Vari04_Weapon_D(RGB).blp
+[2026-04-03 09:46:45] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-04-03 09:46:45] [MPQ][DIAG] frozen=True
+[2026-04-03 09:46:45] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-04-03 09:46:45] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-04-03 09:46:45] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-04-03 09:46:45] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\喇叭7\war3mapImported\Hero_Rehartna_Hair_01_D(RGB).blp
+[2026-04-03 09:46:45] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-04-03 09:46:45] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-04-03 09:46:45] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\喇叭7\war3mapImported\Hero_Rehartna_Vari04_Body_D(RGB).blp
+[2026-04-03 09:46:45] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\喇叭7\war3mapImported\Hero_Rehartna_Eye_01_D(RGB).blp
+[2026-04-03 09:46:45] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-04-03 09:46:45] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-04-03 09:46:45] [MPQ][DIAG]   shared_open=True
+[2026-04-03 09:46:45] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-04-03 09:46:45] [MPQ][DIAG]   shared_open=True
+[2026-04-03 09:46:45] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-04-03 09:46:45] [MPQ][DIAG]   shared_open=True
+[2026-04-03 09:46:45] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-04-03 09:46:45] [MPQ][DIAG]   shared_open=True
+[2026-04-03 09:46:45] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-04-03 09:46:45] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\喇叭7\war3mapImported\Hero_Rehartna_Vari04_Weapon_D(RGB).blp
+[2026-04-03 09:52:14] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-04-03 09:52:14] [MPQ][DIAG] frozen=True
+[2026-04-03 09:52:14] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-04-03 09:52:14] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-04-03 09:52:14] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-04-03 09:52:14] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\猫剑8\Kirze\war3mapImported\Hero_Kirze_Eye_01_D(RGB).blp
+[2026-04-03 09:52:14] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\猫剑8\Kirze\war3mapImported\Hero_Kirze_Cos20Halloween_AC_D.blp
+[2026-04-03 09:52:14] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\猫剑8\Kirze\war3mapImported\Hero_Kirze_Cos20Halloween_Body_D.blp
+[2026-04-03 09:52:14] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-04-03 09:52:14] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\猫剑8\Kirze\war3mapImported\Hero_Kirze_Cos20Halloween_Weapon_D.blp
+[2026-04-03 09:52:14] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-04-03 09:52:14] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-04-03 09:52:14] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-04-03 09:52:14] [MPQ][DIAG]   shared_open=True
+[2026-04-03 09:52:14] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-04-03 09:52:14] [MPQ][DIAG]   shared_open=True
+[2026-04-03 09:52:14] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-04-03 09:52:14] [MPQ][DIAG]   shared_open=True
+[2026-04-03 09:52:14] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-04-03 09:52:14] [MPQ][DIAG]   shared_open=True
+[2026-04-03 09:52:14] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-04-03 09:52:14] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\猫剑8\Kirze\war3mapImported\Hero_Kirze_Hair_01_D(RGB).blp
+[2026-04-03 10:08:01] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-04-03 10:08:01] [MPQ][DIAG] frozen=True
+[2026-04-03 10:08:01] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-04-03 10:08:01] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-04-03 10:08:01] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-04-03 10:08:01] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-04-03 10:08:01] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\猫剑8\Kirze\war3mapImported\Hero_Kirze_Cos20Halloween_AC_D.blp
+[2026-04-03 10:08:01] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\猫剑8\Kirze\war3mapImported\Hero_Kirze_Cos20Halloween_Body_D.blp
+[2026-04-03 10:08:01] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-04-03 10:08:01] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\猫剑8\Kirze\war3mapImported\Hero_Kirze_Eye_01_D(RGB).blp
+[2026-04-03 10:08:01] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\猫剑8\Kirze\war3mapImported\Hero_Kirze_Cos20Halloween_Weapon_D.blp
+[2026-04-03 10:08:01] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-04-03 10:08:01] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-04-03 10:08:01] [MPQ][DIAG]   shared_open=True
+[2026-04-03 10:08:01] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-04-03 10:08:01] [MPQ][DIAG]   shared_open=True
+[2026-04-03 10:08:01] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-04-03 10:08:01] [MPQ][DIAG]   shared_open=True
+[2026-04-03 10:08:01] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-04-03 10:08:01] [MPQ][DIAG]   shared_open=True
+[2026-04-03 10:08:01] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-04-03 10:08:01] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\2026.3.10\做动作\猫剑8\Kirze\war3mapImported\Hero_Kirze_Hair_01_D(RGB).blp
+[2026-04-03 10:13:21] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-04-03 10:13:21] [MPQ][DIAG] frozen=True
+[2026-04-03 10:13:21] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-04-03 10:13:21] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-04-03 10:13:21] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-04-03 10:13:21] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-04-03 10:13:21] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-04-03 10:13:21] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\破面模型楼\破面模型楼\Textures\gutz.blp
+[2026-04-03 10:13:21] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-04-03 10:13:21] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-04-03 10:13:21] [MPQ][DIAG]   shared_open=True
+[2026-04-03 10:13:21] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-04-03 10:13:21] [MPQ][DIAG]   shared_open=True
+[2026-04-03 10:13:21] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-04-03 10:13:21] [MPQ][DIAG]   shared_open=True
+[2026-04-03 10:13:21] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-04-03 10:13:22] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-04-03 10:13:22] [MPQ][DIAG]   shared_open=True
+[2026-04-03 10:13:22] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-04-03 10:13:22] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\破面模型楼\破面模型楼\Textures\Footman.blp
+[2026-04-03 10:18:33] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-04-03 10:18:33] [MPQ][DIAG] frozen=True
+[2026-04-03 10:18:33] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-04-03 10:18:33] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-04-03 10:18:33] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-04-03 10:18:33] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-04-03 10:18:33] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\破面模型楼\破面模型楼\Textures\gutz.blp
+[2026-04-03 10:18:33] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-04-03 10:18:33] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-04-03 10:18:33] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-04-03 10:18:33] [MPQ][DIAG]   shared_open=True
+[2026-04-03 10:18:33] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-04-03 10:18:33] [MPQ][DIAG]   shared_open=True
+[2026-04-03 10:18:33] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-04-03 10:18:33] [MPQ][DIAG]   shared_open=True
+[2026-04-03 10:18:33] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-04-03 10:18:33] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-04-03 10:18:33] [MPQ][DIAG]   shared_open=True
+[2026-04-03 10:18:33] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-04-03 10:18:33] ✅ 从模型目录加载资源: d:\Users\Administrator\Desktop\破面模型楼\破面模型楼\Textures\Footman.blp
+[2026-04-03 10:23:57] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-04-03 10:23:57] [MPQ][DIAG] frozen=True
+[2026-04-03 10:23:57] [MPQ][DIAG] executable=D:\HHXM\人生脚步模型编辑器\人生脚步模型编辑器.exe
+[2026-04-03 10:23:57] [MPQ][DIAG] cwd=d:\HHXM\人生脚步模型编辑器
+[2026-04-03 10:23:57] [MPQ][DIAG] _MEIPASS=D:\HHXM\人生脚步模型编辑器\_internal
+[2026-04-03 10:23:57] [MPQ][DIAG] 当前使用的魔兽目录: d:\games\warcraft iii frozen throne\
+[2026-04-03 10:23:57] [MPQ][DIAG] StormLib ok=True dll=D:\HHXM\人生脚步模型编辑器\StormLib.dll
+[2026-04-03 10:23:57] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-04-03 10:23:57] [MPQ][DIAG] War3Patch.mpq -> d:\games\warcraft iii frozen throne\War3Patch.mpq (exists=True)
+[2026-04-03 10:23:57] [MPQ][DIAG]   shared_open=True
+[2026-04-03 10:23:57] [MPQ][DIAG] War3xLocal.mpq -> d:\games\warcraft iii frozen throne\War3xLocal.mpq (exists=True)
+[2026-04-03 10:23:57] [MPQ][DIAG]   shared_open=True
+[2026-04-03 10:23:57] [MPQ][DIAG] War3x.mpq -> d:\games\warcraft iii frozen throne\War3x.mpq (exists=True)
+[2026-04-03 10:23:57] [MPQ][DIAG]   shared_open=True
+[2026-04-03 10:23:57] [MPQ][DIAG] War3.mpq -> d:\games\warcraft iii frozen throne\War3.mpq (exists=True)
+[2026-04-03 10:23:57] [MPQ][DIAG]   shared_open=True
+[2026-04-03 10:23:57] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-04-03 10:23:57] ✅ 从MPQ加载资源: War3x.mpq -> Textures\Clouds8x8Fire.blp
+[2026-05-23 18:55:21] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-05-23 18:55:21] [MPQ][DIAG] frozen=True
+[2026-05-23 18:55:21] [MPQ][DIAG] executable=D:\Samsung express 2070\_1 Programmes\model editor china\人生脚步模型编辑器.exe
+[2026-05-23 18:55:21] [MPQ][DIAG] cwd=D:\Samsung express 2070\_1 Programmes\model editor china
+[2026-05-23 18:55:21] [MPQ][DIAG] _MEIPASS=D:\Samsung express 2070\_1 Programmes\model editor china\_internal
+[2026-05-23 18:55:21] [MPQ][DIAG] 当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-23 18:55:21] [MPQ][DIAG] StormLib ok=True dll=D:\Samsung express 2070\_1 Programmes\model editor china\StormLib.dll
+[2026-05-23 18:55:21] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-05-23 18:55:21] ✅ 从模型目录加载资源: D:\SOUND FOR XENNN\Buildings\Undead\Ziggurat\tower_range.blp
+[2026-05-23 18:55:21] [MPQ][DIAG] War3Patch.mpq -> F:/WWWW/Warcraft 3\War3Patch.mpq (exists=True)
+[2026-05-23 18:55:21] [MPQ][DIAG]   shared_open=True
+[2026-05-23 18:55:21] [MPQ][DIAG] War3xLocal.mpq -> F:/WWWW/Warcraft 3\War3xLocal.mpq (exists=True)
+[2026-05-23 18:55:21] [MPQ][DIAG]   shared_open=True
+[2026-05-23 18:55:21] [MPQ][DIAG] War3x.mpq -> F:/WWWW/Warcraft 3\War3x.mpq (exists=True)
+[2026-05-23 18:55:22] [MPQ][DIAG]   shared_open=True
+[2026-05-23 18:55:22] [MPQ][DIAG] War3.mpq -> F:/WWWW/Warcraft 3\War3.mpq (exists=True)
+[2026-05-23 18:55:22] ✅ 从MPQ加载资源: War3x.mpq -> Textures\Ghost2.blp
+[2026-05-23 18:55:22] ✅ 从MPQ加载资源: War3x.mpq -> Textures\ShockwaveWater1.blp
+[2026-05-23 18:55:22] ✅ 从MPQ加载资源: War3x.mpq -> Textures\BlueSqGlow.blp
+[2026-05-23 18:55:22] [MPQ][DIAG]   shared_open=True
+[2026-05-23 18:55:22] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-05-23 18:55:22] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-05-23 18:55:22] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamGlow\TeamGlow00.blp
+[2026-05-23 18:55:22] ✅ 从MPQ加载资源: War3x.mpq -> Textures\NewZigguratscarycreepytex.blp
+[2026-05-23 19:22:32] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-05-23 19:22:32] [MPQ][DIAG] frozen=True
+[2026-05-23 19:22:32] [MPQ][DIAG] executable=D:\Samsung express 2070\_1 Programmes\model editor china\人生脚步模型编辑器.exe
+[2026-05-23 19:22:32] [MPQ][DIAG] cwd=D:\Samsung express 2070\_1 Programmes\model editor china
+[2026-05-23 19:22:32] [MPQ][DIAG] _MEIPASS=D:\Samsung express 2070\_1 Programmes\model editor china\_internal
+[2026-05-23 19:22:32] [MPQ][DIAG] 当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-23 19:22:32] [MPQ][DIAG] StormLib ok=True dll=D:\Samsung express 2070\_1 Programmes\model editor china\StormLib.dll
+[2026-05-23 19:22:32] ✅ 从模型目录加载资源: D:\SOUND FOR XENNN\Buildings\Undead\Ziggurat\tower_range.blp
+[2026-05-23 19:22:32] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-05-23 19:22:32] [MPQ][DIAG] War3Patch.mpq -> F:/WWWW/Warcraft 3\War3Patch.mpq (exists=True)
+[2026-05-23 19:22:32] [MPQ][DIAG]   shared_open=True
+[2026-05-23 19:22:32] [MPQ][DIAG] War3xLocal.mpq -> F:/WWWW/Warcraft 3\War3xLocal.mpq (exists=True)
+[2026-05-23 19:22:32] [MPQ][DIAG]   shared_open=True
+[2026-05-23 19:22:32] [MPQ][DIAG] War3x.mpq -> F:/WWWW/Warcraft 3\War3x.mpq (exists=True)
+[2026-05-23 19:22:32] ✅ 从MPQ加载资源: War3x.mpq -> Textures\BlueSqGlow.blp
+[2026-05-23 19:22:32] ✅ 从MPQ加载资源: War3x.mpq -> Textures\Ghost2.blp
+[2026-05-23 19:22:32] ✅ 从MPQ加载资源: War3x.mpq -> Textures\ShockwaveWater1.blp
+[2026-05-23 19:22:32] [MPQ][DIAG]   shared_open=True
+[2026-05-23 19:22:32] [MPQ][DIAG] War3.mpq -> F:/WWWW/Warcraft 3\War3.mpq (exists=True)
+[2026-05-23 19:22:32] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamGlow\TeamGlow00.blp
+[2026-05-23 19:22:32] [MPQ][DIAG]   shared_open=True
+[2026-05-23 19:22:32] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-05-23 19:22:32] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-05-23 19:22:32] ✅ 从MPQ加载资源: War3x.mpq -> Textures\NewZigguratscarycreepytex.blp
+[2026-05-23 19:22:32] ✅ 从MPQ加载资源: War3.mpq -> replaceabletextures\teamcolor\teamcolor05.blp
+[2026-05-23 19:23:51] ✅ 从MPQ加载资源: War3x.mpq -> Textures\NewZigguratscarycreepytex.blp
+[2026-05-23 19:23:53] ✅ 从MPQ加载资源: War3.mpq -> replaceabletextures\teamcolor\teamcolor05.blp
+[2026-05-23 19:26:31] ✅ 从模型目录加载资源: D:\SOUND FOR XENNN\Buildings\NightElf\AncientProtector\tower_range.blp
+[2026-05-23 19:26:31] ✅ 从MPQ加载资源: War3x.mpq -> Buildings\NightElf\AncientProtector\AncientProtector.blp
+[2026-05-23 19:26:31] ✅ 从MPQ加载资源: War3x.mpq -> Textures\Yellow_Glow.blp
+[2026-05-23 19:26:31] ✅ 从MPQ加载资源: War3.mpq -> Textures\Dust5A.blp
+[2026-05-23 19:26:31] ✅ 从MPQ加载资源: War3.mpq -> replaceabletextures\teamcolor\teamcolor05.blp
+[2026-05-23 19:26:31] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-05-23 19:26:31] ✅ 从MPQ加载资源: War3x.mpq -> Buildings\NightElf\AncientProtector\AncientProtector.blp
+[2026-05-23 19:28:44] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-05-23 19:28:44] [MPQ][DIAG] frozen=True
+[2026-05-23 19:28:44] [MPQ][DIAG] executable=D:\Samsung express 2070\_1 Programmes\model editor china\人生脚步模型编辑器.exe
+[2026-05-23 19:28:44] [MPQ][DIAG] cwd=D:\Samsung express 2070\_1 Programmes\model editor china
+[2026-05-23 19:28:44] [MPQ][DIAG] _MEIPASS=D:\Samsung express 2070\_1 Programmes\model editor china\_internal
+[2026-05-23 19:28:44] [MPQ][DIAG] 当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-23 19:28:44] [MPQ][DIAG] StormLib ok=True dll=D:\Samsung express 2070\_1 Programmes\model editor china\StormLib.dll
+[2026-05-23 19:28:44] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-05-23 19:28:44] [MPQ][DIAG] War3Patch.mpq -> F:/WWWW/Warcraft 3\War3Patch.mpq (exists=True)
+[2026-05-23 19:28:44] [MPQ][DIAG]   shared_open=True
+[2026-05-23 19:28:44] [MPQ][DIAG] War3xLocal.mpq -> F:/WWWW/Warcraft 3\War3xLocal.mpq (exists=True)
+[2026-05-23 19:28:44] [MPQ][DIAG]   shared_open=True
+[2026-05-23 19:28:44] [MPQ][DIAG] War3x.mpq -> F:/WWWW/Warcraft 3\War3x.mpq (exists=True)
+[2026-05-23 19:28:44] ✅ 从MPQ加载资源: War3x.mpq -> Textures\Yellow_Glow.blp
+[2026-05-23 19:28:44] [MPQ][DIAG]   shared_open=True
+[2026-05-23 19:28:44] [MPQ][DIAG] War3.mpq -> F:/WWWW/Warcraft 3\War3.mpq (exists=True)
+[2026-05-23 19:28:44] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-05-23 19:28:44] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: tower_range.blp
+[2026-05-23 19:28:44] [MPQ][DIAG]   shared_open=True
+[2026-05-23 19:28:44] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-05-23 19:28:44] ✅ 从MPQ加载资源: War3.mpq -> Textures\Dust5A.blp
+[2026-05-23 19:28:44] ❌ 未找到资源: tower_range.blp
+[2026-05-23 19:28:44] ✅ 从MPQ加载资源: War3.mpq -> replaceabletextures\teamcolor\teamcolor05.blp
+[2026-05-23 19:28:44]    当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-23 19:28:44] ✅ 从MPQ加载资源: War3x.mpq -> Buildings\NightElf\AncientProtector\AncientProtector.blp
+[2026-05-29 23:18:34] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-05-29 23:18:34] [MPQ][DIAG] frozen=True
+[2026-05-29 23:18:34] [MPQ][DIAG] executable=D:\Samsung express 2070\_1 Programmes\model editor china\人生脚步模型编辑器.exe
+[2026-05-29 23:18:34] [MPQ][DIAG] cwd=D:\Samsung express 2070\_1 Programmes\model editor china
+[2026-05-29 23:18:34] [MPQ][DIAG] _MEIPASS=D:\Samsung express 2070\_1 Programmes\model editor china\_internal
+[2026-05-29 23:18:34] [MPQ][DIAG] 当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-29 23:18:34] [MPQ][DIAG] StormLib ok=True dll=D:\Samsung express 2070\_1 Programmes\model editor china\StormLib.dll
+[2026-05-29 23:18:34] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-05-29 23:18:34] [MPQ][DIAG] War3Patch.mpq -> F:/WWWW/Warcraft 3\War3Patch.mpq (exists=True)
+[2026-05-29 23:18:34] [MPQ][DIAG]   shared_open=True
+[2026-05-29 23:18:34] [MPQ][DIAG] War3xLocal.mpq -> F:/WWWW/Warcraft 3\War3xLocal.mpq (exists=True)
+[2026-05-29 23:18:34] [MPQ][DIAG]   shared_open=True
+[2026-05-29 23:18:34] [MPQ][DIAG] War3x.mpq -> F:/WWWW/Warcraft 3\War3x.mpq (exists=True)
+[2026-05-29 23:18:35] [MPQ][DIAG]   shared_open=True
+[2026-05-29 23:18:35] ✅ 从MPQ加载资源: War3x.mpq -> Textures\Yellow_Glow.blp
+[2026-05-29 23:18:35] [MPQ][DIAG] War3.mpq -> F:/WWWW/Warcraft 3\War3.mpq (exists=True)
+[2026-05-29 23:18:35] [MPQ][DIAG]   shared_open=True
+[2026-05-29 23:18:35] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-05-29 23:18:35] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-05-29 23:18:35] ✅ 从MPQ加载资源: War3x.mpq -> Buildings\NightElf\AncientProtector\AncientProtector.blp
+[2026-05-29 23:18:35] ✅ 从MPQ加载资源: War3.mpq -> Textures\Dust5A.blp
+[2026-05-29 23:18:35] ✅ 从MPQ加载资源: War3.mpq -> replaceabletextures\teamcolor\teamcolor05.blp
+[2026-05-29 23:18:35] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: tower_range.blp
+[2026-05-29 23:18:35] ❌ 未找到资源: tower_range.blp
+[2026-05-29 23:18:35]    当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-29 23:18:43] ✅ 从MPQ加载资源: War3x.mpq -> Textures\Shockwave1White.blp
+[2026-05-29 23:18:43] ✅ 从MPQ加载资源: War3x.mpq -> Textures\Ghost2.blp
+[2026-05-29 23:18:43] ✅ 从MPQ加载资源: War3x.mpq -> Textures\Dust3.blp
+[2026-05-29 23:18:43] ✅ 从MPQ加载资源: War3.mpq -> Textures\Flare.blp
+[2026-05-29 23:19:03] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: _HD.w3mod:war3.w3mod\_hd.w3mod\textures\fx\flipbooks\fb_whisp_bw_8x8.blp
+[2026-05-29 23:19:03] ❌ 未找到资源: _HD.w3mod:war3.w3mod\_hd.w3mod\textures\fx\flipbooks\fb_whisp_bw_8x8.blp
+[2026-05-29 23:19:03] ✅ 从模型目录加载资源: F:\WWWW\Warcraft III\fb_smoke_bw_8x8.blp
+[2026-05-29 23:19:03] ✅ 从模型目录加载资源: F:\WWWW\Warcraft III\flare 8x8.png
+[2026-05-29 23:19:03] ✅ 从模型目录加载资源: F:\WWWW\Warcraft III\smoke_bw.blp
+[2026-05-29 23:19:03] ✅ 从模型目录加载资源: F:\WWWW\Warcraft III\flare_bw.blp
+[2026-05-29 23:19:03] ✅ 从模型目录加载资源: F:\WWWW\Warcraft III\flaresimple_bw.blp
+[2026-05-29 23:19:03] ✅ 从模型目录加载资源: F:\WWWW\Warcraft III\shockwavewarp01_bw.blp
+[2026-05-29 23:19:03] ✅ 从模型目录加载资源: F:\WWWW\Warcraft III\flare 8x8.blp
+[2026-05-29 23:19:03] ✅ 从模型目录加载资源: F:\WWWW\Warcraft III\spritesheet.blp
+[2026-05-29 23:19:03]    当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-29 23:19:38] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\AnasterianSunstrider\Neutral_AnasterianSunstrider_Main_Emissive.blp
+[2026-05-29 23:19:38] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamGlow\TeamGlow00.blp
+[2026-05-29 23:19:38] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-05-29 23:19:38] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\AnasterianSunstrider\Neutral_AnasterianSunstrider_Weapon_Diffuse.blp
+[2026-05-29 23:19:38] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\AnasterianSunstrider\Neutral_AnasterianSunstrider_Weapon_Emissive.blp
+[2026-05-29 23:19:38] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\AnasterianSunstrider\Neutral_AnasterianSunstrider_Hair_Diffuse.blp
+[2026-05-29 23:19:38] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\AnasterianSunstrider\Neutral_AnasterianSunstrider_Main_Diffuse.blp
+[2026-05-29 23:20:30] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\WaveRingSoft01_BW.blp
+[2026-05-29 23:20:30] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\Textures\FX\Rune\Rune_FlameStrike_BW.blp
+[2026-05-29 23:20:30] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\Textures\FX\Flare\FlareSimple_BW.blp
+[2026-05-29 23:20:30] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\Textures\FX\Shockwave\WaveRingSoft01_BW.BLP
+[2026-05-29 23:20:30] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\Textures\FX\Gradient\SoftBeamtt_BW.blp
+[2026-05-29 23:20:30] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\Textures\FX\Flare\FlareAmber_BW_4x2.blp
+[2026-05-29 23:21:02] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\illidanfootprint_right.blp
+[2026-05-29 23:21:02] ✅ 从MPQ加载资源: War3x.mpq -> Textures\CloudSingle.blp
+[2026-05-29 23:21:11] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\illidanfootprint_right.blp
+[2026-05-29 23:21:11] ✅ 从MPQ加载资源: War3x.mpq -> Textures\CloudSingle.blp
+[2026-05-29 23:21:25] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\war3mapImported\FlareShot01_BW.blp
+[2026-05-29 23:21:25] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\war3mapImported\FlareSimple_BW.blp
+[2026-05-29 23:21:25] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\war3mapImported\WaveRingSoft_BW.blp
+[2026-05-29 23:21:25] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\war3mapImported\FlareAmber_BW_4x2.blp
+[2026-05-29 23:21:25] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\war3mapImported\WaveRingSoft01_BW.blp
+[2026-05-29 23:21:59] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\Textures\FX\Rune\Rune_FlameStrike_BW.blp
+[2026-05-29 23:21:59] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\Textures\FX\Shockwave\WaveRingSoft01_BW.BLP
+[2026-05-29 23:21:59] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\Textures\FX\Gradient\SoftBeamtt_BW.blp
+[2026-05-29 23:21:59] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\Textures\FX\Flare\FlareAmber_BW_4x2.blp
+[2026-05-29 23:21:59] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\WaveRingSoft01_BW.blp
+[2026-05-29 23:21:59] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\Textures\FX\Flare\FlareSimple_BW.blp
+[2026-05-29 23:22:17] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\WaveRingSoft01_BW.blp
+[2026-05-29 23:22:17] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: _HD.w3mod:Textures/FX/Rune/Rune_FlameStrike_BW.blp
+[2026-05-29 23:22:17] ❌ 未找到资源: _HD.w3mod:Textures/FX/Rune/Rune_FlameStrike_BW.blp
+[2026-05-29 23:22:17]    当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-29 23:22:17] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: _HD.w3mod:Textures/FX/Shockwave/WaveRingSoft01_BW.BLP
+[2026-05-29 23:22:17] ❌ 未找到资源: _HD.w3mod:Textures/FX/Shockwave/WaveRingSoft01_BW.BLP
+[2026-05-29 23:22:17]    当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-29 23:22:17] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: _HD.w3mod:Textures/FX/Flare/FlareAmber_BW_4x2.blp
+[2026-05-29 23:22:17] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: _HD.w3mod:Textures/FX/Flare/FlareSimple_BW.blp
+[2026-05-29 23:22:17] ❌ 未找到资源: _HD.w3mod:Textures/FX/Flare/FlareAmber_BW_4x2.blp
+[2026-05-29 23:22:17]    当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-29 23:22:17] ❌ 未找到资源: _HD.w3mod:Textures/FX/Flare/FlareSimple_BW.blp
+[2026-05-29 23:22:17]    当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-29 23:22:17] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: _HD.w3mod:Textures/FX/Gradient/SoftBeamtt_BW.blp
+[2026-05-29 23:22:17] ❌ 未找到资源: _HD.w3mod:Textures/FX/Gradient/SoftBeamtt_BW.blp
+[2026-05-29 23:22:17]    当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-29 23:23:24] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-05-29 23:23:24] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: Textures\Normal.dds
+[2026-05-29 23:23:24] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: Textures\ORM.dds
+[2026-05-29 23:23:24] ❌ 未找到资源: Textures\Normal.dds
+[2026-05-29 23:23:24] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: Textures\Black32.dds
+[2026-05-29 23:23:24] ❌ 未找到资源: Textures\ORM.dds
+[2026-05-29 23:23:24]    当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-29 23:23:24]    当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-29 23:23:24] ❌ 未找到资源: Textures\Black32.dds
+[2026-05-29 23:23:24]    当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-29 23:23:24] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamGlow\TeamGlow00.blp
+[2026-05-29 23:23:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\CREEPS\heroflamelord\Units\Creeps\HeroFlameLord\HeroFlameLord_Diffuse.blp
+[2026-05-29 23:23:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\CREEPS\heroflamelord\Units\Creeps\HeroFlameLord\heroflamelord_emissive.blp
+[2026-05-29 23:23:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\CREEPS\heroflamelord\Units\Creeps\HeroFlameLord\HeroFlameLord_Body_Diffuse.blp
+[2026-05-29 23:23:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\CREEPS\heroflamelord\Units\Creeps\HeroFlameLord\heroflamelord_heart_emissive.blp
+[2026-05-29 23:23:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\CREEPS\heroflamelord\Units\Creeps\HeroFlameLord\heroflamelord_body_emissive.blp
+[2026-05-29 23:23:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\CREEPS\heroflamelord\Textures\FX\Flare\flareamber_bw_4x2.blp
+[2026-05-29 23:23:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\CREEPS\heroflamelord\Units\Creeps\HeroFlameLord\HeroFlameLord_coreshell_Diffuse.blp
+[2026-05-29 23:23:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\CREEPS\heroflamelord\Textures\FX\Flare\HeroGlow_Bw.blp
+[2026-05-29 23:23:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\CREEPS\heroflamelord\Textures\FX\Shockwave\waveringsoft_bw.blp
+[2026-05-29 23:23:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\CREEPS\heroflamelord\Textures\FX\Flipbooks\fb_whisp_bw_8x8.blp
+[2026-05-29 23:23:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\CREEPS\heroflamelord\Textures\FX\Flare\flaresimple_bw.blp
+[2026-05-29 23:23:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\CREEPS\heroflamelord\Units\Creeps\HeroFlameLord\HeroFlameLord_Heart_Diffuse.blp
+[2026-05-29 23:23:41] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\CREEPS\heroflamelord\Units\Creeps\HeroFlameLord\heroflamelord_body_emissive.blp
+[2026-05-29 23:23:41] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\CREEPS\heroflamelord\Units\Creeps\HeroFlameLord\HeroFlameLord_Heart_Diffuse.blp
+[2026-05-29 23:23:41] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\CREEPS\heroflamelord\Units\Creeps\HeroFlameLord\HeroFlameLord_Diffuse.blp
+[2026-05-29 23:23:41] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\CREEPS\heroflamelord\Units\Creeps\HeroFlameLord\HeroFlameLord_Body_Diffuse.blp
+[2026-05-29 23:23:41] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\CREEPS\heroflamelord\Units\Creeps\HeroFlameLord\heroflamelord_emissive.blp
+[2026-05-29 23:23:41] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\CREEPS\heroflamelord\Units\Creeps\HeroFlameLord\heroflamelord_heart_emissive.blp
+[2026-05-29 23:23:41] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\CREEPS\heroflamelord\Units\Creeps\HeroFlameLord\HeroFlameLord_coreshell_Diffuse.blp
+[2026-05-29 23:23:41] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\CREEPS\heroflamelord\Textures\FX\Flare\flaresimple_bw.blp
+[2026-05-29 23:23:41] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\CREEPS\heroflamelord\Textures\FX\Shockwave\waveringsoft_bw.blp
+[2026-05-29 23:23:41] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\CREEPS\heroflamelord\Textures\FX\Flipbooks\fb_whisp_bw_8x8.blp
+[2026-05-29 23:23:41] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\CREEPS\heroflamelord\Textures\FX\Flare\flareamber_bw_4x2.blp
+[2026-05-29 23:23:41] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-05-29 23:23:41] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamGlow\TeamGlow00.blp
+[2026-05-29 23:23:41] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: fb_whisp_bw_8x8 invert.blp
+[2026-05-29 23:23:41] ❌ 未找到资源: fb_whisp_bw_8x8 invert.blp
+[2026-05-29 23:23:41]    当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-29 23:23:41] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: whisp_8x8_PART_2.blp
+[2026-05-29 23:23:41] ❌ 未找到资源: whisp_8x8_PART_2.blp
+[2026-05-29 23:23:41]    当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-29 23:23:41] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\CREEPS\heroflamelord\thickened_image_1.blp
+[2026-05-29 23:23:41] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\CREEPS\heroflamelord\enhanced_image2.blp
+[2026-05-29 23:24:07] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Flare\FlareSimple_BW.blp
+[2026-05-29 23:24:07] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Shockwave\WaveRingSoft_BW.blp
+[2026-05-29 23:24:07] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\UNITS\NIGHTELF\WISP\nightelf_wisp_ingame_diffuse.blp
+[2026-05-29 23:24:07] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Shockwave\WaveRingSoft01_BW.blp
+[2026-05-29 23:24:07] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\storm_eye_reflection.blp
+[2026-05-29 23:24:07] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Ground\GroundCrackSpell_Color.blp
+[2026-05-29 23:24:07] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Flare\FlareAmber_BW_4x2.blp
+[2026-05-29 23:24:07] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Flipbooks\FB_Whisp_BW_8x8.blp
+[2026-05-29 23:24:07] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Rune\Rune_FlameStrike_BW.blp
+[2026-05-29 23:24:07] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Flipbooks\FB_SmokeBlur_BW_8x8.blp
+[2026-05-29 23:24:07] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Gradient\SoftBeamtt_BW.blp
+[2026-05-29 23:24:07] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Shockwave\EnergyRingBlur_BW.blp
+[2026-05-29 23:24:07] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Shockwave\ShockwaveSoft_BW.blp
+[2026-05-29 23:24:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Ground\GroundCrackSpell_Color.blp
+[2026-05-29 23:24:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Flare\FlareSimple_BW.blp
+[2026-05-29 23:24:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\UNITS\NIGHTELF\WISP\nightelf_wisp_ingame_diffuse.blp
+[2026-05-29 23:24:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Flipbooks\FB_Whisp_BW_8x8.blp
+[2026-05-29 23:24:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Shockwave\ShockwaveSoft_BW.blp
+[2026-05-29 23:24:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Shockwave\WaveRingSoft01_BW.blp
+[2026-05-29 23:24:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Shockwave\EnergyRingBlur_BW.blp
+[2026-05-29 23:24:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Shockwave\WaveRingSoft_BW.blp
+[2026-05-29 23:24:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Rune\Rune_FlameStrike_BW.blp
+[2026-05-29 23:24:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Gradient\SoftBeamtt_BW.blp
+[2026-05-29 23:24:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Flare\FlareAmber_BW_4x2.blp
+[2026-05-29 23:24:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\storm_eye_reflection.blp
+[2026-05-29 23:24:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Flipbooks\FB_SmokeBlur_BW_8x8.blp
+[2026-05-29 23:24:29] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Rune\Rune_FlameStrike_BW.blp
+[2026-05-29 23:24:29] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Ground\GroundCrackSpell_Color.blp
+[2026-05-29 23:24:29] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Shockwave\WaveRingSoft01_BW.blp
+[2026-05-29 23:24:29] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Shockwave\WaveRingSoft_BW.blp
+[2026-05-29 23:24:29] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Gradient\SoftBeamtt_BW.blp
+[2026-05-29 23:24:29] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Flare\FlareAmber_BW_4x2.blp
+[2026-05-29 23:24:29] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Flipbooks\FB_Whisp_BW_8x8.blp
+[2026-05-29 23:24:29] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS\Textures\FX\Flare\flaresimple_bw_trail.blp
+[2026-05-29 23:25:49] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamGlow\TeamGlow00.blp
+[2026-05-29 23:25:49] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-05-29 23:25:49] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\JennallaDeemspring\Human_JennallaDeemspring_Main_Diffuse.blp
+[2026-05-29 23:25:49] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\JennallaDeemspring\Human_JennallaDeemspring_Weapon_Diffuse.blp
+[2026-05-29 23:25:49] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\JennallaDeemspring\Human_JennallaDeemspring_Hair_Diffuse.blp
+[2026-05-29 23:25:49] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\JennallaDeemspring\Human_JennallaDeemspring_Main_Emissive.blp
+[2026-05-29 23:26:24] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamGlow\TeamGlow00.blp
+[2026-05-29 23:26:24] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-05-29 23:26:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\HighElfArchMage\Neutral_HighElfArchmage_Main_Diffuse.blp
+[2026-05-29 23:26:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\HighElfArchMage\Neutral_HighElfArchmage_Weapon_Diffuse.blp
+[2026-05-29 23:26:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\HighElfArchMage\Neutral_HighElfArchmage_Pauldron_Emissive.blp
+[2026-05-29 23:26:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\HighElfArchMage\Neutral_HighElfArchmage_HorseFur_Diffuse.blp
+[2026-05-29 23:26:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\HighElfArchMage\Neutral_HighElfArchmage_Pauldron_Diffuse.blp
+[2026-05-29 23:26:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\HighElfArchMage\Neutral_HighElfArchmage_Hair_Diffuse.blp
+[2026-05-29 23:26:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\HighElfArchMage\Neutral_HighElfArchmage_Weapon_Emissive.blp
+[2026-05-29 23:26:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\HighElfArchMage\Neutral_HighElfArchmage_Main_Emissive.blp
+[2026-05-29 23:26:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\HighElfArchMage\Neutral_HighElfArchmage_Horse_Emissive.blp
+[2026-05-29 23:26:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\HighElfArchMage\Neutral_HighElfArchmage_Horse_Diffuse.blp
+[2026-05-29 23:26:56] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-05-29 23:26:56] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\BloodElfWagon\Human_Wagon_Emissive.blp
+[2026-05-29 23:26:56] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\BloodElfWagon\Human_Wagon_Diffuse.blp
+[2026-05-29 23:27:04] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-05-29 23:27:04] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\BloodElfPeasant\Human_WorkerBloodElf_Main_Diffuse.blp
+[2026-05-29 23:27:04] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\BloodElfPeasant\Human_WorkerBloodElf_Weapon_Diffuse.blp
+[2026-05-29 23:27:04] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\BloodElfPeasant\Human_WorkerBloodElf_Gold_Diffuse.blp
+[2026-05-29 23:27:04] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\BloodElfPeasant\Human_WorkerBloodElf_Lumber_Diffuse.blp
+[2026-05-29 23:27:04] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\BloodElfPeasant\Human_WorkerBloodElf_Hair_Diffuse.blp
+[2026-05-29 23:27:04] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\BloodElfPeasant\Human_WorkerBloodElf_Main_Emissive.blp
+[2026-05-29 23:27:04] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\textures\Human_Male_Corpse_Diffuse.blp
+[2026-05-29 23:28:05] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-05-29 23:28:05] [MPQ][DIAG] frozen=True
+[2026-05-29 23:28:05] [MPQ][DIAG] executable=D:\Samsung express 2070\_1 Programmes\model editor china\人生脚步模型编辑器.exe
+[2026-05-29 23:28:05] [MPQ][DIAG] cwd=D:\Samsung express 2070\_1 Programmes\model editor china
+[2026-05-29 23:28:05] [MPQ][DIAG] _MEIPASS=D:\Samsung express 2070\_1 Programmes\model editor china\_internal
+[2026-05-29 23:28:05] [MPQ][DIAG] 当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-29 23:28:05] [MPQ][DIAG] StormLib ok=True dll=D:\Samsung express 2070\_1 Programmes\model editor china\StormLib.dll
+[2026-05-29 23:28:05] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\BloodElfPeasant\Human_WorkerBloodElf_Main_Emissive.blp
+[2026-05-29 23:28:05] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\BloodElfPeasant\Human_WorkerBloodElf_Weapon_Diffuse.blp
+[2026-05-29 23:28:05] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-05-29 23:28:05] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\BloodElfPeasant\Human_WorkerBloodElf_Hair_Diffuse.blp
+[2026-05-29 23:28:05] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\BloodElfPeasant\Human_WorkerBloodElf_Lumber_Diffuse.blp
+[2026-05-29 23:28:05] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\textures\Human_Male_Corpse_Diffuse.blp
+[2026-05-29 23:28:05] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\BloodElfPeasant\Human_WorkerBloodElf_Gold_Diffuse.blp
+[2026-05-29 23:28:05] [MPQ][DIAG] War3Patch.mpq -> F:/WWWW/Warcraft 3\War3Patch.mpq (exists=True)
+[2026-05-29 23:28:05] [MPQ][DIAG]   shared_open=True
+[2026-05-29 23:28:05] [MPQ][DIAG] War3xLocal.mpq -> F:/WWWW/Warcraft 3\War3xLocal.mpq (exists=True)
+[2026-05-29 23:28:05] [MPQ][DIAG]   shared_open=True
+[2026-05-29 23:28:05] [MPQ][DIAG] War3x.mpq -> F:/WWWW/Warcraft 3\War3x.mpq (exists=True)
+[2026-05-29 23:28:05] [MPQ][DIAG]   shared_open=True
+[2026-05-29 23:28:05] [MPQ][DIAG] War3.mpq -> F:/WWWW/Warcraft 3\War3.mpq (exists=True)
+[2026-05-29 23:28:06] [MPQ][DIAG]   shared_open=True
+[2026-05-29 23:28:06] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-05-29 23:28:06] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-05-29 23:28:06] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\BloodElfPeasant\Human_WorkerBloodElf_Main_Diffuse.blp
+[2026-05-29 23:28:47] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\frostmourne\softbeam_bw.blp
+[2026-05-29 23:28:47] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\frostmourne\Buildings\Other\Frostmourne\Undead_FrostmournePedestal_Emissive.blp
+[2026-05-29 23:28:47] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\frostmourne\flaresimple02_bw.blp
+[2026-05-29 23:28:47] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\frostmourne\fb_whisp_fireundead_8x8.blp
+[2026-05-29 23:28:47] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\frostmourne\Grayscale swirling vortex sprite sheet.blp
+[2026-05-29 23:28:47] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\frostmourne\ghot 3.blp
+[2026-05-29 23:28:47] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\frostmourne\Buildings\Other\Frostmourne\Undead_FrostmournePedestal_Diffuse.blp
+[2026-05-29 23:28:47] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\frostmourne\fb_whisp_fireundead_8x8_180.blp
+[2026-05-29 23:28:47] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\frostmourne\shockwavewarp01_blur_bw_8x8.blp
+[2026-05-29 23:28:47] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\frostmourne\OutputSlate_2x4.blp
+[2026-05-29 23:28:47] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\frostmourne\fb_whisp_fireundead_8x8_+90.blp
+[2026-05-29 23:28:47] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\frostmourne\fb_whisp_fireundead_8x8_-90.blp
+[2026-05-29 23:28:47] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\EFFECTS NEW\frostmourne\O'zgarmas spiral energiya effekti.blp
+[2026-05-30 00:10:15] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-05-30 00:10:15] [MPQ][DIAG] frozen=True
+[2026-05-30 00:10:15] [MPQ][DIAG] executable=D:\Samsung express 2070\_1 Programmes\model editor china\人生脚步模型编辑器.exe
+[2026-05-30 00:10:15] [MPQ][DIAG] cwd=D:\Samsung express 2070\_1 Programmes\model editor china
+[2026-05-30 00:10:15] [MPQ][DIAG] _MEIPASS=D:\Samsung express 2070\_1 Programmes\model editor china\_internal
+[2026-05-30 00:10:15] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\BloodElfPeasant\Human_WorkerBloodElf_Weapon_Diffuse.blp
+[2026-05-30 00:10:15] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\BloodElfPeasant\Human_WorkerBloodElf_Lumber_Diffuse.blp
+[2026-05-30 00:10:15] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\BloodElfPeasant\Human_WorkerBloodElf_Main_Emissive.blp
+[2026-05-30 00:10:15] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\BloodElfPeasant\Human_WorkerBloodElf_Hair_Diffuse.blp
+[2026-05-30 00:10:15] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\BloodElfPeasant\Human_WorkerBloodElf_Gold_Diffuse.blp
+[2026-05-30 00:10:15] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\textures\Human_Male_Corpse_Diffuse.blp
+[2026-05-30 00:10:15] [MPQ][DIAG] 当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-30 00:10:15] [MPQ][DIAG] StormLib ok=True dll=D:\Samsung express 2070\_1 Programmes\model editor china\StormLib.dll
+[2026-05-30 00:10:15] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-05-30 00:10:15] [MPQ][DIAG] War3Patch.mpq -> F:/WWWW/Warcraft 3\War3Patch.mpq (exists=True)
+[2026-05-30 00:10:15] [MPQ][DIAG]   shared_open=True
+[2026-05-30 00:10:15] [MPQ][DIAG] War3xLocal.mpq -> F:/WWWW/Warcraft 3\War3xLocal.mpq (exists=True)
+[2026-05-30 00:10:15] [MPQ][DIAG]   shared_open=True
+[2026-05-30 00:10:15] [MPQ][DIAG] War3x.mpq -> F:/WWWW/Warcraft 3\War3x.mpq (exists=True)
+[2026-05-30 00:10:16] [MPQ][DIAG]   shared_open=True
+[2026-05-30 00:10:16] [MPQ][DIAG] War3.mpq -> F:/WWWW/Warcraft 3\War3.mpq (exists=True)
+[2026-05-30 00:10:16] [MPQ][DIAG]   shared_open=True
+[2026-05-30 00:10:16] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-05-30 00:10:16] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-05-30 00:10:16] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\BloodElfPeasant\Human_WorkerBloodElf_Main_Diffuse.blp
+[2026-05-30 00:14:10] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamGlow\TeamGlow00.blp
+[2026-05-30 00:14:10] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-05-30 00:14:10] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\AnasterianSunstrider\Neutral_AnasterianSunstrider_Main_Emissive.blp
+[2026-05-30 00:14:10] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\AnasterianSunstrider\Neutral_AnasterianSunstrider_Main_Diffuse.blp
+[2026-05-30 00:14:10] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\AnasterianSunstrider\Neutral_AnasterianSunstrider_Weapon_Emissive.blp
+[2026-05-30 00:14:10] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\AnasterianSunstrider\Neutral_AnasterianSunstrider_Hair_Diffuse.blp
+[2026-05-30 00:14:10] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\AnasterianSunstrider\Neutral_AnasterianSunstrider_Weapon_Diffuse.blp
+[2026-05-30 00:14:23] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\textures\Human_Male_Corpse_Diffuse.blp
+[2026-05-30 00:14:23] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-05-30 00:14:23] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\BloodElfEngineer\Human_BloodElfEngineer_Main_Emissive.blp
+[2026-05-30 00:14:23] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\BloodElfEngineer\Human_BloodElfEngineer_Fur_Diffuse.blp
+[2026-05-30 00:14:23] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\BloodElfEngineer\Human_BloodElfEngineer_Lumber_Diffuse.blp
+[2026-05-30 00:14:23] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\BloodElfEngineer\Human_BloodElfEngineer_Weapon_Diffuse.blp
+[2026-05-30 00:14:23] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\BloodElfEngineer\Human_BloodElfEngineer_Scroll_Diffuse.blp
+[2026-05-30 00:14:23] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\BloodElfEngineer\Human_BloodElfEngineer_Main_Diffuse.blp
+[2026-05-30 00:14:24] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\BloodElfEngineer\Human_BloodElfEngineer_Gold_Diffuse.blp
+[2026-05-30 00:14:37] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\textures\Human_Male_Corpse_Diffuse.blp
+[2026-05-30 00:14:37] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-05-30 00:14:37] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\BloodElfLieutenant\Human_BloodElfLieutenant_Shield_Emissive.blp
+[2026-05-30 00:14:37] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\BloodElfLieutenant\Human_BloodElfLieutenant_Main_Emissive.blp
+[2026-05-30 00:14:37] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\BloodElfLieutenant\Human_BloodElfLieutenant_Hair_Diffuse.blp
+[2026-05-30 00:14:37] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\BloodElfLieutenant\Human_BloodElfLieutenant_Shield_Diffuse.blp
+[2026-05-30 00:14:37] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\BloodElfLieutenant\Human_BloodElfLieutenant_Weapon_Diffuse.blp
+[2026-05-30 00:14:37] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Other\BloodElfLieutenant\Human_BloodElfLieutenant_Main_Diffuse.blp
+[2026-05-30 23:09:37] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-05-30 23:09:37] [MPQ][DIAG] frozen=True
+[2026-05-30 23:09:37] [MPQ][DIAG] executable=D:\Samsung express 2070\_1 Programmes\model editor china\人生脚步模型编辑器.exe
+[2026-05-30 23:09:37] [MPQ][DIAG] cwd=D:\Samsung express 2070\_1 Programmes\model editor china
+[2026-05-30 23:09:37] [MPQ][DIAG] _MEIPASS=D:\Samsung express 2070\_1 Programmes\model editor china\_internal
+[2026-05-30 23:09:37] [MPQ][DIAG] 当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-30 23:09:37] [MPQ][DIAG] StormLib ok=True dll=D:\Samsung express 2070\_1 Programmes\model editor china\StormLib.dll
+[2026-05-30 23:09:37] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-05-30 23:09:37] [MPQ][DIAG] War3Patch.mpq -> F:/WWWW/Warcraft 3\War3Patch.mpq (exists=True)
+[2026-05-30 23:09:37] [MPQ][DIAG]   shared_open=True
+[2026-05-30 23:09:37] [MPQ][DIAG] War3xLocal.mpq -> F:/WWWW/Warcraft 3\War3xLocal.mpq (exists=True)
+[2026-05-30 23:09:37] [MPQ][DIAG]   shared_open=True
+[2026-05-30 23:09:37] [MPQ][DIAG] War3x.mpq -> F:/WWWW/Warcraft 3\War3x.mpq (exists=True)
+[2026-05-30 23:09:37] [MPQ][DIAG]   shared_open=True
+[2026-05-30 23:09:37] [MPQ][DIAG] War3.mpq -> F:/WWWW/Warcraft 3\War3.mpq (exists=True)
+[2026-05-30 23:09:37] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: Human_HighElfMale_Hair_Diffuse.tif_baked.tga
+[2026-05-30 23:09:37] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: _HD.w3mod:Units/Critters/ElfVillagerMan/Human_HighElfMale_Main_Emissive.blp
+[2026-05-30 23:09:37] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: Human_Male_Corpse_Diffuse.tif_baked.tga
+[2026-05-30 23:09:37] ❌ 未找到资源: Human_HighElfMale_Hair_Diffuse.tif_baked.tga
+[2026-05-30 23:09:37] [MPQ][DIAG]   shared_open=True
+[2026-05-30 23:09:37]    当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-30 23:09:37] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: Human_HighElfMale_Lumber_Diffuse.tif_baked.tga
+[2026-05-30 23:09:37] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: Human_HighElfMale_Gold_Diffuse.tif_baked.tga
+[2026-05-30 23:09:37] ❌ 未找到资源: _HD.w3mod:Units/Critters/ElfVillagerMan/Human_HighElfMale_Main_Emissive.blp
+[2026-05-30 23:09:37] ❌ 未找到资源: Human_Male_Corpse_Diffuse.tif_baked.tga
+[2026-05-30 23:09:37] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-05-30 23:09:37] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: Human_HighElfMale_Weapon_Diffuse.tif_baked.tga
+[2026-05-30 23:09:37] ❌ 未找到资源: Human_HighElfMale_Lumber_Diffuse.tif_baked.tga
+[2026-05-30 23:09:37]    当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-30 23:09:37] ❌ 未找到资源: Human_HighElfMale_Gold_Diffuse.tif_baked.tga
+[2026-05-30 23:09:37]    当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-30 23:09:37]    当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-30 23:09:37] ❌ 未找到资源: Human_HighElfMale_Weapon_Diffuse.tif_baked.tga
+[2026-05-30 23:09:37]    当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-30 23:09:37]    当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-30 23:09:37] ⚠️ 资源未在MPQ中找到，尝试从软件根目录/MPQ/读取: Human_HighElfMale_Main_Diffuse.tif_baked.tga
+[2026-05-30 23:09:37] ❌ 未找到资源: Human_HighElfMale_Main_Diffuse.tif_baked.tga
+[2026-05-30 23:09:37]    当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-30 23:13:20] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Weapon_Diffuse.blp
+[2026-05-30 23:13:20] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Textures\Human_Male_Corpse_Diffuse.blp
+[2026-05-30 23:13:20] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Lumber_Diffuse.blp
+[2026-05-30 23:13:20] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Hair_Diffuse.blp
+[2026-05-30 23:13:20] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Gold_Diffuse.blp
+[2026-05-30 23:13:20] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Main_Diffuse.blp
+[2026-05-30 23:14:56] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-05-30 23:14:56] [MPQ][DIAG] frozen=True
+[2026-05-30 23:14:56] [MPQ][DIAG] executable=D:\Samsung express 2070\_1 Programmes\model editor china\人生脚步模型编辑器.exe
+[2026-05-30 23:14:56] [MPQ][DIAG] cwd=D:\Samsung express 2070\_1 Programmes\model editor china
+[2026-05-30 23:14:56] [MPQ][DIAG] _MEIPASS=D:\Samsung express 2070\_1 Programmes\model editor china\_internal
+[2026-05-30 23:14:56] [MPQ][DIAG] 当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-30 23:14:56] [MPQ][DIAG] StormLib ok=True dll=D:\Samsung express 2070\_1 Programmes\model editor china\StormLib.dll
+[2026-05-30 23:14:56] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Gold_Diffuse.blp
+[2026-05-30 23:14:56] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-05-30 23:14:56] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Weapon_Diffuse.blp
+[2026-05-30 23:14:56] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Lumber_Diffuse.blp
+[2026-05-30 23:14:56] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Hair_Diffuse.blp
+[2026-05-30 23:14:56] [MPQ][DIAG] War3Patch.mpq -> F:/WWWW/Warcraft 3\War3Patch.mpq (exists=True)
+[2026-05-30 23:14:56] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Main_Diffuse.blp
+[2026-05-30 23:14:56] [MPQ][DIAG]   shared_open=True
+[2026-05-30 23:14:56] [MPQ][DIAG] War3xLocal.mpq -> F:/WWWW/Warcraft 3\War3xLocal.mpq (exists=True)
+[2026-05-30 23:14:56] [MPQ][DIAG]   shared_open=True
+[2026-05-30 23:14:56] [MPQ][DIAG] War3x.mpq -> F:/WWWW/Warcraft 3\War3x.mpq (exists=True)
+[2026-05-30 23:14:56] [MPQ][DIAG]   shared_open=True
+[2026-05-30 23:14:56] [MPQ][DIAG] War3.mpq -> F:/WWWW/Warcraft 3\War3.mpq (exists=True)
+[2026-05-30 23:14:57] [MPQ][DIAG]   shared_open=True
+[2026-05-30 23:14:57] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-05-30 23:14:57] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Textures\Human_Male_Corpse_Diffuse.blp
+[2026-05-30 23:15:02] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Textures\Human_Male_Corpse_Diffuse.blp
+[2026-05-30 23:15:04] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Lumber_Diffuse.blp
+[2026-05-30 23:15:04] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Gold_Diffuse.blp
+[2026-05-30 23:15:04] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Weapon_Diffuse.blp
+[2026-05-30 23:15:04] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Textures\Human_Male_Corpse_Diffuse.blp
+[2026-05-30 23:15:04] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Hair_Diffuse.blp
+[2026-05-30 23:15:04] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Main_Diffuse.blp
+[2026-05-30 23:15:04] ✅ 从MPQ加载资源: War3.mpq -> Textures\BTNtempW.blp
+[2026-05-30 23:15:06] ✅ 从MPQ加载资源: War3.mpq -> Textures\BTNtempW.blp
+[2026-05-30 23:15:33] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Textures\Human_Male_Corpse_Diffuse.blp
+[2026-05-30 23:15:33] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Weapon_Diffuse.blp
+[2026-05-30 23:15:33] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Gold_Diffuse.blp
+[2026-05-30 23:15:33] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Hair_Diffuse.blp
+[2026-05-30 23:15:33] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Lumber_Diffuse.blp
+[2026-05-30 23:15:33] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Main_Diffuse.blp
+[2026-05-30 23:15:33] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-05-30 23:15:36] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Hair_Diffuse.blp
+[2026-05-30 23:15:37] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-05-30 23:18:00] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Textures\Human_Male_Corpse_Diffuse.blp
+[2026-05-30 23:18:02] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-05-30 23:18:03] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Main_Diffuse.blp
+[2026-05-30 23:18:04] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Lumber_Diffuse.blp
+[2026-05-30 23:18:16] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Textures\Human_Male_Corpse_Diffuse.blp
+[2026-05-30 23:18:44] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-05-30 23:21:39] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-05-30 23:21:39] [MPQ][DIAG] frozen=True
+[2026-05-30 23:21:39] [MPQ][DIAG] executable=D:\Samsung express 2070\_1 Programmes\model editor china\人生脚步模型编辑器.exe
+[2026-05-30 23:21:39] [MPQ][DIAG] cwd=D:\Samsung express 2070\_1 Programmes\model editor china
+[2026-05-30 23:21:39] [MPQ][DIAG] _MEIPASS=D:\Samsung express 2070\_1 Programmes\model editor china\_internal
+[2026-05-30 23:21:39] [MPQ][DIAG] 当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-30 23:21:39] [MPQ][DIAG] StormLib ok=True dll=D:\Samsung express 2070\_1 Programmes\model editor china\StormLib.dll
+[2026-05-30 23:21:39] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-05-30 23:21:39] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Gold_Diffuse.blp
+[2026-05-30 23:21:39] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Lumber_Diffuse.blp
+[2026-05-30 23:21:39] [MPQ][DIAG] War3Patch.mpq -> F:/WWWW/Warcraft 3\War3Patch.mpq (exists=True)
+[2026-05-30 23:21:39] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Weapon_Diffuse.blp
+[2026-05-30 23:21:39] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Hair_Diffuse.blp
+[2026-05-30 23:21:39] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Main_Diffuse.blp
+[2026-05-30 23:21:39] [MPQ][DIAG]   shared_open=True
+[2026-05-30 23:21:39] [MPQ][DIAG] War3xLocal.mpq -> F:/WWWW/Warcraft 3\War3xLocal.mpq (exists=True)
+[2026-05-30 23:21:39] [MPQ][DIAG]   shared_open=True
+[2026-05-30 23:21:39] [MPQ][DIAG] War3x.mpq -> F:/WWWW/Warcraft 3\War3x.mpq (exists=True)
+[2026-05-30 23:21:39] [MPQ][DIAG]   shared_open=True
+[2026-05-30 23:21:39] [MPQ][DIAG] War3.mpq -> F:/WWWW/Warcraft 3\War3.mpq (exists=True)
+[2026-05-30 23:21:39] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-05-30 23:21:39] [MPQ][DIAG]   shared_open=True
+[2026-05-30 23:21:39] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-05-30 23:21:39] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Textures\Human_Male_Corpse_Diffuse.blp
+[2026-05-30 23:23:38] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-05-30 23:23:38] [MPQ][DIAG] frozen=True
+[2026-05-30 23:23:38] [MPQ][DIAG] executable=D:\Samsung express 2070\_1 Programmes\model editor china\人生脚步模型编辑器.exe
+[2026-05-30 23:23:38] [MPQ][DIAG] cwd=D:\Samsung express 2070\_1 Programmes\model editor china
+[2026-05-30 23:23:38] [MPQ][DIAG] _MEIPASS=D:\Samsung express 2070\_1 Programmes\model editor china\_internal
+[2026-05-30 23:23:38] [MPQ][DIAG] 当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-05-30 23:23:38] [MPQ][DIAG] StormLib ok=True dll=D:\Samsung express 2070\_1 Programmes\model editor china\StormLib.dll
+[2026-05-30 23:23:38] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Lumber_Diffuse.blp
+[2026-05-30 23:23:38] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-05-30 23:23:38] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Weapon_Diffuse.blp
+[2026-05-30 23:23:38] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Gold_Diffuse.blp
+[2026-05-30 23:23:38] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Hair_Diffuse.blp
+[2026-05-30 23:23:38] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Main_Diffuse.blp
+[2026-05-30 23:23:38] [MPQ][DIAG] War3Patch.mpq -> F:/WWWW/Warcraft 3\War3Patch.mpq (exists=True)
+[2026-05-30 23:23:38] [MPQ][DIAG]   shared_open=True
+[2026-05-30 23:23:38] [MPQ][DIAG] War3xLocal.mpq -> F:/WWWW/Warcraft 3\War3xLocal.mpq (exists=True)
+[2026-05-30 23:23:38] [MPQ][DIAG]   shared_open=True
+[2026-05-30 23:23:38] [MPQ][DIAG] War3x.mpq -> F:/WWWW/Warcraft 3\War3x.mpq (exists=True)
+[2026-05-30 23:23:38] [MPQ][DIAG]   shared_open=True
+[2026-05-30 23:23:38] [MPQ][DIAG] War3.mpq -> F:/WWWW/Warcraft 3\War3.mpq (exists=True)
+[2026-05-30 23:23:38] [MPQ][DIAG]   shared_open=True
+[2026-05-30 23:23:38] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-05-30 23:23:38] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-05-30 23:23:38] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Textures\Human_Male_Corpse_Diffuse.blp
+[2026-05-30 23:27:22] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Textures\Human_Male_Corpse_Diffuse.blp
+[2026-05-30 23:27:24] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-05-30 23:27:31] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Textures\Human_Male_Corpse_Diffuse.blp
+[2026-05-30 23:27:31] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Weapon_Diffuse.blp
+[2026-05-30 23:27:31] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Lumber_Diffuse.blp
+[2026-05-30 23:27:31] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Gold_Diffuse.blp
+[2026-05-30 23:27:31] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Hair_Diffuse.blp
+[2026-05-30 23:27:31] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Main_Diffuse.blp
+[2026-05-30 23:27:31] ✅ 从MPQ加载资源: War3.mpq -> Textures\BTNtempW.blp
+[2026-05-30 23:27:31] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-05-30 23:27:33] ✅ 从MPQ加载资源: War3.mpq -> Textures\BTNtempW.blp
+[2026-05-30 23:27:59] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Textures\Human_Male_Corpse_Diffuse.blp
+[2026-05-30 23:27:59] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Gold_Diffuse.blp
+[2026-05-30 23:27:59] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Lumber_Diffuse.blp
+[2026-05-30 23:27:59] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Weapon_Diffuse.blp
+[2026-05-30 23:27:59] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Hair_Diffuse.blp
+[2026-05-30 23:27:59] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Main_Diffuse.blp
+[2026-05-30 23:27:59] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-05-30 23:27:59] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-05-30 23:28:32] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Textures\Human_Male_Corpse_Diffuse.blp
+[2026-05-30 23:28:32] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Gold_Diffuse.blp
+[2026-05-30 23:28:32] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Lumber_Diffuse.blp
+[2026-05-30 23:28:32] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Weapon_Diffuse.blp
+[2026-05-30 23:28:32] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Hair_Diffuse.blp
+[2026-05-30 23:28:32] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Main_Diffuse.blp
+[2026-05-30 23:28:32] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-05-30 23:28:32] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\units\critters\elfvillagerman\human_highelfmale_main_emissive.blp
+[2026-05-30 23:28:32] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\units\critters\elfvillagerman\human_highelfmale_main_emissive.blp
+[2026-05-30 23:28:38] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Textures\Human_Male_Corpse_Diffuse.blp
+[2026-05-30 23:28:38] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Gold_Diffuse.blp
+[2026-05-30 23:28:38] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Lumber_Diffuse.blp
+[2026-05-30 23:28:38] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Weapon_Diffuse.blp
+[2026-05-30 23:28:38] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\units\critters\elfvillagerman\human_highelfmale_main_emissive.blp
+[2026-05-30 23:28:38] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Hair_Diffuse.blp
+[2026-05-30 23:28:38] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Main_Diffuse.blp
+[2026-05-30 23:28:38] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-06-01 18:35:12] [MPQ][DIAG] ===== MPQ 诊断开始 =====
+[2026-06-01 18:35:12] [MPQ][DIAG] frozen=True
+[2026-06-01 18:35:12] [MPQ][DIAG] executable=D:\Samsung express 2070\_1 Programmes\model editor china\人生脚步模型编辑器.exe
+[2026-06-01 18:35:12] [MPQ][DIAG] cwd=D:\Samsung express 2070\_1 Programmes\model editor china
+[2026-06-01 18:35:12] [MPQ][DIAG] _MEIPASS=D:\Samsung express 2070\_1 Programmes\model editor china\_internal
+[2026-06-01 18:35:12] [MPQ][DIAG] 当前使用的魔兽目录: F:/WWWW/Warcraft 3
+[2026-06-01 18:35:12] [MPQ][DIAG] StormLib ok=True dll=D:\Samsung express 2070\_1 Programmes\model editor china\StormLib.dll
+[2026-06-01 18:35:12] [MPQ][DIAG] MPQ 文件检查/尝试打开：
+[2026-06-01 18:35:12] [MPQ][DIAG] War3Patch.mpq -> F:/WWWW/Warcraft 3\War3Patch.mpq (exists=True)
+[2026-06-01 18:35:12] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Gold_Diffuse.blp
+[2026-06-01 18:35:12] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Lumber_Diffuse.blp
+[2026-06-01 18:35:12] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Hair_Diffuse.blp
+[2026-06-01 18:35:12] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\units\critters\elfvillagerman\human_highelfmale_main_emissive.blp
+[2026-06-01 18:35:12] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Weapon_Diffuse.blp
+[2026-06-01 18:35:12] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Units\Critters\ElfVillagerMan\Human_HighElfMale_Main_Diffuse.blp
+[2026-06-01 18:35:12] [MPQ][DIAG]   shared_open=True
+[2026-06-01 18:35:12] [MPQ][DIAG] War3xLocal.mpq -> F:/WWWW/Warcraft 3\War3xLocal.mpq (exists=True)
+[2026-06-01 18:35:12] [MPQ][DIAG]   shared_open=True
+[2026-06-01 18:35:12] [MPQ][DIAG] War3x.mpq -> F:/WWWW/Warcraft 3\War3x.mpq (exists=True)
+[2026-06-01 18:35:12] [MPQ][DIAG]   shared_open=True
+[2026-06-01 18:35:12] [MPQ][DIAG] War3.mpq -> F:/WWWW/Warcraft 3\War3.mpq (exists=True)
+[2026-06-01 18:35:12] [MPQ][DIAG]   shared_open=True
+[2026-06-01 18:35:12] [MPQ][DIAG] ===== MPQ 诊断结束 =====
+[2026-06-01 18:35:12] ✅ 从MPQ加载资源: War3.mpq -> ReplaceableTextures\TeamColor\TeamColor00.blp
+[2026-06-01 18:35:12] ✅ 从模型目录加载资源: D:\Samsung express 2070\New World\Elfs\Textures\Human_Male_Corpse_Diffuse.blp
